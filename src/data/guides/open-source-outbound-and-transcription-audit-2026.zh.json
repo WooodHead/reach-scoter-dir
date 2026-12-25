@@ -1,0 +1,367 @@
+{
+  "slug": "open-source-outbound-and-transcription-audit-2026",
+  "title": "2026 年开源客户拓展、CRM 与语音转写项目核查：14 个明确 SPDX 许可证仓库（合计 202,781 Stars）",
+  "subtitle": "完整列出全部 14 个通过明确 SPDX 许可证核查的开源替代项目及其 GitHub 仓库地址、星标数与最近提交日期，并单独说明被排除的 3 个 NOASSERTION 仓库。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅供 B2B 软件公开报价与开源许可证信息参考，绝不构成反垃圾邮件合规认证（如 CAN-SPAM、GDPR、CASL）、数据隐私审核签发或任何法律与监管意见。下文 SPDX 标签为 2026-12-25 从 GitHub 提取的客观元数据，不构成关于许可证义务的法律建议。",
+  "sections": [
+    {
+      "heading": "核查结果与统计汇总",
+      "paragraphs": [
+        "截至 2026-12-25，在 ReachScoter 收录的 182 个平台中，共有 14 个开源仓库通过了严格的明确 SPDX 许可证检查。这 14 个仓库的 GitHub 星标总计恰好为 202,781。",
+        "另外 3 个知名度较高的仓库（twentyhq/twenty、mautic/mautic 与 laudspeaker/laudspeaker）未计入上述名单和星标总数，因为 GitHub 自动识别返回的许可证结果为 NOASSERTION，无法归为单一明确的 SPDX 标识。"
+      ],
+      "bullets": [
+        "明确 SPDX 许可证仓库总数：14 个，截至 2026-12-25 合计 202,781 Stars。",
+        "宽松许可证占比最高：MIT（7 个仓库，119,220 Stars，58.8%）、BSD-2-Clause（1 个仓库，27,141 Stars，13.4%）与 Apache-2.0（2 个仓库，5,322 Stars，2.6%）合计 10 个仓库、151,683 Stars（占 74.8%）。",
+        "网络强传染许可证占比：AGPL-3.0 共 4 个仓库、51,098 Stars（占 25.2%），集中在邮件投递和客户管理系统。",
+        "分类分布：对话分析 5 个仓库（102,686 Stars）、冷邮件基础设施 4 个仓库（60,654 Stars）、销售互动 1 个仓库（24,424 Stars）、购买意图与预测 CRM 3 个仓库（11,892 Stars）、线索补全与消息自动化 1 个仓库（3,125 Stars）。",
+        "排除名单：twentyhq/twenty、mautic/mautic 与 laudspeaker/laudspeaker 在下文单独记录，不计入 202,781 总星标。"
+      ]
+    },
+    {
+      "heading": "完整清单：全部 14 个明确 SPDX 许可证开源仓库",
+      "paragraphs": [
+        "下表完整收录 2026-12-25 核验的全部 14 个仓库原始信息，按星标数从高到低排列。全部 14 行 Stars 相加恰好等于 202,781。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "展示名称（标识）",
+          "所属分类",
+          "SPDX 许可证",
+          "Stars",
+          "最近提交日期",
+          "GitHub 地址"
+        ],
+        "rows": [
+          [
+            "Zackriya-Solutions/meetily",
+            "Meetily (meetily-oss)",
+            "conversation-intel",
+            "MIT",
+            "33,711",
+            "2026-12-17",
+            "https://github.com/Zackriya-Solutions/meetily"
+          ],
+          [
+            "SYSTRAN/faster-whisper",
+            "faster-whisper (faster-whisper-oss)",
+            "conversation-intel",
+            "MIT",
+            "27,787",
+            "2026-12-21",
+            "https://github.com/SYSTRAN/faster-whisper"
+          ],
+          [
+            "m-bain/whisperX",
+            "WhisperX (whisperx-oss)",
+            "conversation-intel",
+            "BSD-2-Clause",
+            "27,141",
+            "2026-12-24",
+            "https://github.com/m-bain/whisperX"
+          ],
+          [
+            "knadh/listmonk",
+            "listmonk (listmonk-oss)",
+            "cold-email-infra",
+            "AGPL-3.0",
+            "24,838",
+            "2026-12-25",
+            "https://github.com/knadh/listmonk"
+          ],
+          [
+            "krayin/laravel-crm",
+            "Krayin CRM (krayin-oss)",
+            "sales-engagement",
+            "MIT",
+            "24,424",
+            "2026-12-21",
+            "https://github.com/krayin/laravel-crm"
+          ],
+          [
+            "postalserver/postal",
+            "Postal (postal-oss)",
+            "cold-email-infra",
+            "MIT",
+            "17,044",
+            "2026-12-18",
+            "https://github.com/postalserver/postal"
+          ],
+          [
+            "aaPanel/BillionMail",
+            "BillionMail (billionmail-oss)",
+            "cold-email-infra",
+            "AGPL-3.0",
+            "16,575",
+            "2026-06-11",
+            "https://github.com/aaPanel/BillionMail"
+          ],
+          [
+            "pyannote/pyannote-audio",
+            "pyannote.audio (pyannote-oss)",
+            "conversation-intel",
+            "MIT",
+            "10,932",
+            "2026-12-03",
+            "https://github.com/pyannote/pyannote-audio"
+          ],
+          [
+            "salesagility/SuiteCRM",
+            "SuiteCRM (suitecrm-oss)",
+            "buyer-intent-forecasting",
+            "AGPL-3.0",
+            "5,933",
+            "2026-12-15",
+            "https://github.com/salesagility/SuiteCRM"
+          ],
+          [
+            "espocrm/espocrm",
+            "EspoCRM (espocrm-oss)",
+            "buyer-intent-forecasting",
+            "AGPL-3.0",
+            "3,752",
+            "2026-12-25",
+            "https://github.com/espocrm/espocrm"
+          ],
+          [
+            "dittofeed/dittofeed",
+            "Dittofeed (dittofeed-oss)",
+            "lead-enrichment",
+            "MIT",
+            "3,125",
+            "2026-10-12",
+            "https://github.com/dittofeed/dittofeed"
+          ],
+          [
+            "Vexa-ai/vexa",
+            "Vexa (vexa-oss)",
+            "conversation-intel",
+            "Apache-2.0",
+            "3,115",
+            "2026-12-25",
+            "https://github.com/Vexa-ai/vexa"
+          ],
+          [
+            "cortezaproject/corteza",
+            "Corteza (corteza-oss)",
+            "buyer-intent-forecasting",
+            "Apache-2.0",
+            "2,207",
+            "2026-12-15",
+            "https://github.com/cortezaproject/corteza"
+          ],
+          [
+            "mettle/sendportal",
+            "SendPortal (sendportal-oss)",
+            "cold-email-infra",
+            "MIT",
+            "2,197",
+            "2026-10-22",
+            "https://github.com/mettle/sendportal"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX 许可证分布（客观元数据统计）",
+      "paragraphs": [
+        "下表按精确的 SPDX 许可证标识汇总全部 14 个仓库。此统计仅反映仓库主许可证标签，不针对任何具体商业产品或二次修改情形提供法律解释。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 许可证",
+          "仓库数量",
+          "合计 Stars",
+          "占 202,781 总星标比例",
+          "包含仓库"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "7",
+            "119,220",
+            "58.8%",
+            "Zackriya-Solutions/meetily、SYSTRAN/faster-whisper、krayin/laravel-crm、postalserver/postal、pyannote/pyannote-audio、dittofeed/dittofeed、mettle/sendportal"
+          ],
+          [
+            "AGPL-3.0",
+            "4",
+            "51,098",
+            "25.2%",
+            "knadh/listmonk、aaPanel/BillionMail、salesagility/SuiteCRM、espocrm/espocrm"
+          ],
+          [
+            "BSD-2-Clause",
+            "1",
+            "27,141",
+            "13.4%",
+            "m-bain/whisperX"
+          ],
+          [
+            "Apache-2.0",
+            "2",
+            "5,322",
+            "2.6%",
+            "Vexa-ai/vexa、cortezaproject/corteza"
+          ]
+        ]
+      },
+      "bullets": [
+        "MIT（7 个仓库，119,220 Stars）：覆盖最广，横跨会议转写、邮件投递、CRM 与消息自动化。",
+        "AGPL-3.0（4 个仓库，51,098 Stars）：集中在群发邮件与 CRM 项目（listmonk、BillionMail、SuiteCRM、EspoCRM）；若团队修改代码并对外提供网络服务，通常需请法务核查其源码公开义务。",
+        "BSD-2-Clause（1 个仓库，27,141 Stars）：仅包含语音转写与时间轴项目 m-bain/whisperX。",
+        "Apache-2.0（2 个仓库，5,322 Stars）：包含对话分析项目 Vexa-ai/vexa 与 CRM 及预测项目 cortezaproject/corteza。"
+      ]
+    },
+    {
+      "heading": "分类分布与代码更新活跃度",
+      "paragraphs": [
+        "把最近提交日期与星标数放在一起看，更容易区分持续维护项目与更新放缓项目。14 个仓库中有 13 个在 2026 年 10 月至 12 月 25 日之间有过提交记录，只有 aaPanel/BillionMail 的最近提交停留在 2026-06-11。"
+      ],
+      "table": {
+        "headers": [
+          "ReachScoter 分类",
+          "开源仓库数",
+          "合计 Stars",
+          "最新提交日期",
+          "包含仓库"
+        ],
+        "rows": [
+          [
+            "conversation-intel",
+            "5",
+            "102,686",
+            "2026-12-25",
+            "Zackriya-Solutions/meetily、SYSTRAN/faster-whisper、m-bain/whisperX、pyannote/pyannote-audio、Vexa-ai/vexa"
+          ],
+          [
+            "cold-email-infra",
+            "4",
+            "60,654",
+            "2026-12-25",
+            "knadh/listmonk、postalserver/postal、aaPanel/BillionMail、mettle/sendportal"
+          ],
+          [
+            "sales-engagement",
+            "1",
+            "24,424",
+            "2026-12-21",
+            "krayin/laravel-crm"
+          ],
+          [
+            "buyer-intent-forecasting",
+            "3",
+            "11,892",
+            "2026-12-25",
+            "salesagility/SuiteCRM、espocrm/espocrm、cortezaproject/corteza"
+          ],
+          [
+            "lead-enrichment",
+            "1",
+            "3,125",
+            "2026-10-12",
+            "dittofeed/dittofeed"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "被排除的 NOASSERTION 仓库（3 个项目）",
+      "paragraphs": [
+        "为了保持开源许可证筛选结果清晰可核查，凡是 GitHub 自动检测返回 NOASSERTION 的仓库均被排除在 14 个名单之外，也不计入 202,781 星标总数。",
+        "排除并不代表这些项目不安全、停更或无法使用。它仅说明自动化检查发现了自定义、混合或分段许可文本，需人工法务审查后再确定是否符合企业的许可要求。"
+      ],
+      "table": {
+        "headers": [
+          "被排除仓库",
+          "核查状态",
+          "排除原因"
+        ],
+        "rows": [
+          [
+            "twentyhq/twenty",
+            "已排除（NOASSERTION）",
+            "GitHub SPDX 检测返回 NOASSERTION，暂不计入 14 个仓库与 202,781 星标总数，需人工审查许可证条款。"
+          ],
+          [
+            "mautic/mautic",
+            "已排除（NOASSERTION）",
+            "GitHub SPDX 检测返回 NOASSERTION，暂不计入 14 个仓库与 202,781 星标总数，需人工审查许可证条款。"
+          ],
+          [
+            "laudspeaker/laudspeaker",
+            "已排除（NOASSERTION）",
+            "GitHub SPDX 检测返回 NOASSERTION，暂不计入 14 个仓库与 202,781 星标总数，需人工审查许可证条款。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "自建开源与商业 SaaS 的成本构成差异",
+      "paragraphs": [
+        "软件授权费为 $0 不代表总拥有成本为 $0。自行部署会把按席位月费置换成服务器算力、工程维护时间、稳定性保障以及发信信誉管理等长期投入。",
+        "对照 ReachScoter 目录中的已核验商业起步价：商业会议录音工具年付起步为 $8 至 $19/用户/月（50 席位约 $400 至 $950/月，对应 Krisp Pro 至 Avoma Startup 与 Grain Starter）；冷邮件基础设施平台公开固定档如 Smartlead（$39/月）、Instantly（$47/月），按邮箱计费工具如 Warmup Inbox（$15/邮箱/月）。"
+      ],
+      "bullets": [
+        "语音转写组合：Zackriya-Solutions/meetily（MIT）、SYSTRAN/faster-whisper（MIT）、m-bain/whisperX（BSD-2-Clause）、pyannote/pyannote-audio（MIT）与 Vexa-ai/vexa（Apache-2.0）可替代部分商业录音工具，但 GPU 或服务器成本、模型更新与存储费用需另行计算。",
+        "邮件投递组合：knadh/listmonk（AGPL-3.0）、postalserver/postal（MIT）、aaPanel/BillionMail（AGPL-3.0）与 mettle/sendportal（MIT）承担邮件发送与投递管理，团队仍需自行维护域名解析校验、退信处理、发信信誉以及相关合规要求。",
+        "CRM 与自动化组合：krayin/laravel-crm（MIT）、salesagility/SuiteCRM（AGPL-3.0）、espocrm/espocrm（AGPL-3.0）、cortezaproject/corteza（Apache-2.0）与 dittofeed/dittofeed（MIT）提供可自改的记录系统，无需按席位续交 SaaS 年费。"
+      ]
+    },
+    {
+      "heading": "法律与非专业建议声明",
+      "paragraphs": [
+        "本文所有 SPDX 标签均摘自 2026-12-25 观察到的 GitHub 仓库级许可证元数据。子目录代码、第三方依赖包、预训练语音模型权重以及可选插件可能带有各自独立的许可条款。",
+        "在分发、嵌入、商业托管或基于上述任何仓库对外提供修改版本前，以及在依据 CAN-SPAM、GDPR、CASL 或当地录音同意法规开展商业邮件联系与会议录音前，请务必咨询专业法律顾问。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "本次共核查多少个明确 SPDX 许可证仓库？星标总数是多少？",
+      "a": "本次共核查 14 个明确 SPDX 许可证的开源仓库，截至 2026-12-25 的 GitHub 星标总数恰好为 202,781。"
+    },
+    {
+      "q": "为什么 twentyhq/twenty、mautic/mautic 和 laudspeaker/laudspeaker 被排除？",
+      "a": "这三个仓库在 GitHub 许可证自动检测中均返回 NOASSERTION，无法对应单一明确的 SPDX 标识，因此本文将其单独列出且不计入 14 个仓库和 202,781 星标总数。"
+    },
+    {
+      "q": "哪种 SPDX 许可证的仓库数和星标数最多？",
+      "a": "MIT 最多，共 7 个仓库、119,220 Stars（占 202,781 的 58.8%）；其次是 AGPL-3.0（4 个仓库、51,098 Stars，25.2%）、BSD-2-Clause（1 个仓库、27,141 Stars，13.4%）和 Apache-2.0（2 个仓库、5,322 Stars，2.6%）。"
+    },
+    {
+      "q": "哪些仓库在 2026-12-25 当天仍有代码提交？",
+      "a": "共有 3 个仓库的最近提交日期为 2026-12-25：knadh/listmonk、espocrm/espocrm 与 Vexa-ai/vexa。14 个仓库中有 13 个在 2026 年 10 月至 12 月间有更新，最久的是 aaPanel/BillionMail（2026-06-11）。"
+    },
+    {
+      "q": "明确 SPDX 标签是否代表所有依赖包和语音模型权重也使用同一许可证？",
+      "a": "不代表。仓库级 SPDX 标签仅反映 GitHub 检测到的主许可证。打包依赖、容器镜像、插件和外部语音模型可能带有独立授权条款，需要团队逐项核对。"
+    },
+    {
+      "q": "本文是否提供关于 AGPL-3.0 或 CAN-SPAM/GDPR/CASL 的法律意见？",
+      "a": "不提供。本文仅提供 B2B 软件公开报价与开源元数据信息参考，不构成法律意见、许可证放行结论或反垃圾邮件合规认证。"
+    }
+  ],
+  "sources": [
+    { "label": "Zackriya-Solutions/meetily", "url": "https://github.com/Zackriya-Solutions/meetily" },
+    { "label": "SYSTRAN/faster-whisper", "url": "https://github.com/SYSTRAN/faster-whisper" },
+    { "label": "m-bain/whisperX", "url": "https://github.com/m-bain/whisperX" },
+    { "label": "knadh/listmonk", "url": "https://github.com/knadh/listmonk" },
+    { "label": "krayin/laravel-crm", "url": "https://github.com/krayin/laravel-crm" },
+    { "label": "postalserver/postal", "url": "https://github.com/postalserver/postal" },
+    { "label": "aaPanel/BillionMail", "url": "https://github.com/aaPanel/BillionMail" },
+    { "label": "pyannote/pyannote-audio", "url": "https://github.com/pyannote/pyannote-audio" },
+    { "label": "salesagility/SuiteCRM", "url": "https://github.com/salesagility/SuiteCRM" },
+    { "label": "espocrm/espocrm", "url": "https://github.com/espocrm/espocrm" },
+    { "label": "dittofeed/dittofeed", "url": "https://github.com/dittofeed/dittofeed" },
+    { "label": "Vexa-ai/vexa", "url": "https://github.com/Vexa-ai/vexa" },
+    { "label": "cortezaproject/corteza", "url": "https://github.com/cortezaproject/corteza" },
+    { "label": "mettle/sendportal", "url": "https://github.com/mettle/sendportal" },
+    { "label": "Smartlead 官方定价", "url": "https://www.smartlead.ai/pricing" },
+    { "label": "Instantly 官方定价", "url": "https://instantly.ai/pricing" },
+    { "label": "Warmup Inbox 官方定价", "url": "https://www.warmupinbox.com/pricing" },
+    { "label": "ReachScoter 平台目录", "url": "https://reachscoter.windseed.app" }
+  ]
+}

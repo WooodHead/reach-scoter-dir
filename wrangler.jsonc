@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "reach-scoter-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "reach-scoter-dir-dev",
+      "routes": [
+        {
+          "pattern": "reachscoter-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "9021b177eb19a4ce65b784afde52d9ca"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "reach-scoter-dir-db-dev",
+          "database_id": "2f9fe089-89f5-46d3-a71c-f2c95c6cfc98"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "reach-scoter-dir",
+      "routes": [
+        {
+          "pattern": "reachscoter.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "17 15 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "9021b177eb19a4ce65b784afde52d9ca"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "reach-scoter-dir-db",
+          "database_id": "3bbbcfcf-5d86-40f1-b365-8e1c59cfd8b0"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

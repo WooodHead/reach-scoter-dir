@@ -1,0 +1,222 @@
+{
+  "slug": "sales-engagement-and-sequencing-pricing-2026",
+  "title": "Sales Engagement & Sequencing Pricing 2026: 12 Verified Rate Cards Compared",
+  "subtitle": "Per-seat vs flat-tier scaling math across 1, 5, 10, and 25 seats, annual-vs-monthly billing premiums, free tiers, and LinkedIn sender add-ons.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational B2B software pricing and open-source license reference only, verified on 2026-12-25 from public vendor pricing pages. NOT anti-spam legal compliance certification (CAN-SPAM, GDPR, CASL), data-privacy sign-off, or regulatory advice. Final invoices may vary by taxes, contact quotas, optional add-ons, and negotiated volume discounts.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Seat Math Beats Headline Prices",
+      "paragraphs": [
+        "ReachScoter tracks 182 outbound and revenue platforms in total (22 commercial, 16 freemium, and 14 clean-SPDX open-source repositories = 52 priced or open-source entries, plus 130 custom-quote vendors). Within the 39 cataloged sales-engagement platforms, 12 publish transparent 2026 USD rate cards suitable for head-to-head budget modeling.",
+        "Headline entry prices cluster tightly between $15 and $100 per month, yet total spend diverges sharply once team size moves past 3 seats. The five flat-tier base plans scale by prospect list, contact cap, or workspace rather than per user, whereas the seven per-seat or per-sender tools multiply linearly until a volume band or Agency bundle kicks in.",
+        "Four pricing decisions drive most 2026 sequencing budgets: choosing per-seat vs flat-tier billing, locking annual or quarterly terms to avoid 9.7% to 40.0% monthly premiums, separating included free quotas from upgrade triggers, and budgeting LinkedIn sender slots as their own line item."
+      ],
+      "bullets": [
+        "Lowest per-seat entry rate: Yesware Pro at $15/seat/mo annual ($19 monthly), with a free forever tier.",
+        "Lowest flat-tier entry rate: SalesBlink Starter at $25/mo annual ($29 monthly), followed by Saleshandy Starter at $34/mo annual ($41 monthly).",
+        "Steepest monthly billing surcharge: Reply.io monthly ($49/seat) is +40.0% above its annual rate ($35/seat); Expandi Launch monthly ($79/acct) is +33.9% above annual ($59/acct); Snov.io Starter monthly ($49) is +33.3% above annual ($36.75).",
+        "Largest volume break at 25 senders: HeyReach Agency ($999/mo flat for 25–50 senders) cuts 25-sender spend by $801/mo (44.5%) vs linear Growth quarterly ($1,800/mo) and $976/mo (49.4%) vs Growth monthly ($1,975/mo).",
+        "Open-source context: Krayin CRM (krayin/laravel-crm, MIT license, 24,424 GitHub stars as of 2026-12-21) is the sole clean-SPDX open-source repo in the sales-engagement category for teams willing to self-host."
+      ]
+    },
+    {
+      "heading": "All 12 Verified Sales-Engagement Rate Cards (2026 USD)",
+      "paragraphs": [
+        "The table below summarizes every verified public USD rate card in the ReachScoter sales-engagement category as of 2026-12-25. Annual rates show the monthly equivalent under annual billing, except HeyReach Growth which bills quarterly at $72/seat/mo."
+      ],
+      "table": {
+        "headers": ["Platform (Slug)", "Access", "Billing Model", "Entry Plan", "Annual / Mo Eq.", "Monthly", "Key Quotas & Add-On Notes"],
+        "rows": [
+          ["Apollo.io (apollo-io)", "Freemium", "Per seat", "Basic", "$49/seat", "$49/seat", "Free tier (900 credits); Basic 30k credits; Professional $79/seat/mo annual (48k credits)."],
+          ["Reply.io (reply-io)", "Commercial", "Per seat", "Email Volume", "$35/seat", "$49/seat", "Annual billed at -30% vendor label ($35 vs $49, exact -28.6%); scales by monthly active contacts."],
+          ["Klenty (klenty)", "Commercial", "Flat tier", "Startup", "$100 flat", "$100 flat", "8k prospects billed annually; Dialer + Call Intelligence add-on +$100/mo."],
+          ["Mailshake (mailshake)", "Commercial", "Per seat", "Starter", "$25/seat", "$29/seat", "Email Outreach $45/$49; Sales Engagement $85/$99 per user/mo."],
+          ["QuickMail (quickmail)", "Commercial", "Flat tier", "Basic", "$49 flat", "$49 flat", "1,000 uploaded contacts; Pro $99/mo (25,000 contacts); Expert $299/mo (2 workspaces)."],
+          ["Snov.io (snov-io)", "Freemium", "Flat tier", "Starter", "$36.75 flat", "$49 flat", "Free trial/starter tier; Pro S $89.25/$119; LinkedIn slot +$69/mo."],
+          ["Mixmax (mixmax)", "Freemium", "Per seat", "SMB", "$29/seat", "$29/seat", "Free tier (50 recipients/mo); higher tiers from $89–$129/user/mo."],
+          ["Yesware (yesware)", "Freemium", "Per seat", "Pro", "$15/seat", "$19/seat", "Free forever tier; Premium $45 monthly; Enterprise $85 monthly."],
+          ["Saleshandy (saleshandy)", "Commercial", "Flat tier", "Starter", "$34 flat", "$41 flat", "Annual $408/yr; Pro $76/$99; Scale $149/$189."],
+          ["Expandi (expandi)", "Commercial", "Per account", "Solo", "$79/acct", "$99/acct", "Studio $69/$89 per acct (2–10 accts); Launch $59/$79 per acct (11–24 accts)."],
+          ["HeyReach (heyreach)", "Commercial", "Per sender", "Growth", "$72/seat (qtr)", "$79/sender", "Agency $999/mo flat (25–50 senders); Unlimited $2,999/mo."],
+          ["SalesBlink (salesblink)", "Commercial", "Flat tier", "Starter", "$25 flat", "$29 flat", "Growth $79/$99; Business $179/$199."]
+        ]
+      }
+    },
+    {
+      "heading": "Scaling Cost Matrix: 1, 5, 10, and 25 Seats (Annual / Quarterly Baseline)",
+      "paragraphs": [
+        "All figures below reflect monthly USD spend using each vendor's discounted annual billing rate (or quarterly rate for HeyReach Growth) before optional add-ons such as extra credits, dialers, or LinkedIn slots.",
+        "For flat-tier plans, the listed entry price is shown across columns because public rate cards anchor billing to prospect, contact, or workspace tiers rather than headcount. Always confirm seat allowances and contact volume caps before deploying a flat-tier entry plan across 10 or 25 reps.",
+        "Expandi publishes tiered per-account pricing only up to 24 accounts (Launch $59/account/mo annual, $79 monthly). The 25-seat column therefore displays the Launch unit-rate floor as a reference marker; teams at 25 or more LinkedIn accounts must request custom volume pricing."
+      ],
+      "table": {
+        "headers": ["Platform", "Model", "1 Seat", "5 Seats", "10 Seats", "25 Seats", "12-Mo Run Rate at 25 Seats"],
+        "rows": [
+          ["Yesware (Pro)", "Per seat", "$15", "$75", "$150", "$375", "$4,500/yr"],
+          ["Mailshake (Starter)", "Per seat", "$25", "$125", "$250", "$625", "$7,500/yr"],
+          ["Mixmax (SMB)", "Per seat", "$29", "$145", "$290", "$725", "$8,700/yr"],
+          ["Reply.io (Email Volume)", "Per seat", "$35", "$175", "$350", "$875", "$10,500/yr"],
+          ["Apollo.io (Basic)", "Per seat", "$49", "$245", "$490", "$1,225", "$14,700/yr"],
+          ["Expandi (Solo/Studio/Launch)", "Per account", "$79 (Solo)", "$345 (Studio)", "$690 (Studio)", "$1,475 floor (above 24)", "$17,700/yr floor"],
+          ["HeyReach (Growth/Agency)", "Per sender / flat", "$72 (Growth qtr)", "$360 (Growth qtr)", "$720 (Growth qtr)", "$999 (Agency flat)", "$11,988/yr"],
+          ["SalesBlink (Starter)", "Flat tier", "$25", "$25 (cap check)", "$25 (cap check)", "$25 (cap check)", "$300/yr base"],
+          ["Saleshandy (Starter)", "Flat tier", "$34", "$34 (cap check)", "$34 (cap check)", "$34 (cap check)", "$408/yr base"],
+          ["Snov.io (Starter)", "Flat tier", "$36.75", "$36.75 (cap check)", "$36.75 (cap check)", "$36.75 (cap check)", "$441/yr base"],
+          ["QuickMail (Basic)", "Flat tier", "$49", "$49 (1k cap)", "$49 (1k cap)", "$49 (1k cap)", "$588/yr base"],
+          ["Klenty (Startup)", "Flat tier", "$100", "$100 (8k prosp.)", "$100 (8k prosp.)", "$100 (8k prosp.)", "$1,200/yr base"]
+        ]
+      },
+      "bullets": [
+        "Monthly-billing equivalents at 25 seats for linear per-seat plans: Yesware $475/mo ($5,700/yr), Mailshake $725/mo ($8,700/yr), Mixmax $725/mo ($8,700/yr), Reply.io $1,225/mo ($14,700/yr), Apollo Basic $1,225/mo ($14,700/yr), and Expandi Launch floor $1,975/mo ($23,700/yr).",
+        "If a 25-rep team outgrows flat entry caps and moves up to published higher flat tiers, budgets still stay below high-end per-seat tools: QuickMail Pro is $99/mo (25,000 contacts) or Expert $299/mo (2 workspaces), Saleshandy Scale is $149/mo annual ($189 monthly), SalesBlink Business is $179/mo annual ($199 monthly), and Klenty Startup plus Dialer is $200/mo annual."
+      ]
+    },
+    {
+      "heading": "Per-Seat vs Flat-Tier Crossover Math",
+      "paragraphs": [
+        "Break-even seat count equals the flat-tier monthly fee divided by the per-seat monthly rate. Whenever seat count climbs strictly above that break-even integer, the flat-tier package costs less on software licensing alone—assuming the flat plan's contact, prospect, and workspace quotas cover your team's outbound volume.",
+        "The biggest surprise in 2026 rate cards is how early crossover occurs: even against higher flat tiers such as Klenty Startup ($100/mo) or QuickMail Pro ($99/mo), teams switch from cheaper-looking per-seat plans after just 3 to 7 reps."
+      ],
+      "table": {
+        "headers": ["Per-Seat Plan (Annual Rate)", "Flat-Tier Alternative", "Exact Ratio", "Flat Plan Is Cheaper At", "Cost Comparison at Crossover"],
+        "rows": [
+          ["Mailshake Starter ($25/seat)", "Saleshandy Starter ($34)", "1.36 seats", "2 seats", "$50 vs $34/mo"],
+          ["Yesware Pro ($15/seat)", "SalesBlink Starter ($25)", "1.67 seats", "2 seats", "$30 vs $25/mo"],
+          ["Mixmax SMB ($29/seat)", "QuickMail Basic ($49)", "1.69 seats", "2 seats", "$58 vs $49/mo"],
+          ["Mailshake Starter ($25/seat)", "QuickMail Basic ($49)", "1.96 seats", "2 seats", "$50 vs $49/mo"],
+          ["Apollo.io Basic ($49/seat)", "QuickMail Pro ($99)", "2.02 seats", "3 seats", "$147 vs $99/mo"],
+          ["Apollo.io Basic ($49/seat)", "Klenty Startup ($100)", "2.04 seats", "3 seats", "$147 vs $100/mo"],
+          ["Yesware Pro ($15/seat)", "Saleshandy Starter ($34)", "2.27 seats", "3 seats", "$45 vs $34/mo"],
+          ["Yesware Pro ($15/seat)", "Snov.io Starter ($36.75)", "2.45 seats", "3 seats", "$45 vs $36.75/mo"],
+          ["Reply.io ($35/seat)", "QuickMail Pro ($99)", "2.83 seats", "3 seats", "$105 vs $99/mo"],
+          ["Reply.io ($35/seat)", "Klenty Startup ($100)", "2.86 seats", "3 seats", "$105 vs $100/mo"],
+          ["Yesware Pro ($15/seat)", "QuickMail Basic ($49)", "3.27 seats", "4 seats", "$60 vs $49/mo"],
+          ["Mixmax SMB ($29/seat)", "Klenty Startup ($100)", "3.45 seats", "4 seats", "$116 vs $100/mo"],
+          ["Mailshake Starter ($25/seat)", "QuickMail Pro ($99)", "3.96 seats", "4 seats", "$100 vs $99/mo"],
+          ["Mailshake Starter ($25/seat)", "Klenty Startup ($100)", "4.00 seats", "5 seats", "$125 vs $100/mo (tie at 4)"],
+          ["Reply.io ($35/seat)", "Saleshandy Scale ($149)", "4.26 seats", "5 seats", "$175 vs $149/mo"],
+          ["Apollo.io Basic ($49/seat)", "QuickMail Expert ($299)", "6.10 seats", "7 seats", "$343 vs $299/mo"],
+          ["Yesware Pro ($15/seat)", "Klenty Startup ($100)", "6.67 seats", "7 seats", "$105 vs $100/mo"],
+          ["Yesware Pro ($15/seat)", "Klenty + Dialer ($200)", "13.33 seats", "14 seats", "$210 vs $200/mo"],
+          ["HeyReach Growth ($72 qtr)", "HeyReach Agency ($999)", "13.88 senders", "14 senders", "$1,008 vs $999/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "Annual vs Monthly Billing Premiums",
+      "paragraphs": [
+        "Of the 12 verified sales-engagement vendors, 4 publish identical entry monthly and annual rates (Apollo.io $49, Klenty $100, Mixmax $29, and QuickMail $49), while 8 charge a visible premium for shorter billing cycles. Teams running multi-quarter outbound programs should measure the monthly surcharge directly before assuming month-to-month flexibility is inexpensive."
+      ],
+      "table": {
+        "headers": ["Platform / Tier", "Annual (or Qtr) Rate", "Monthly Rate", "Monthly Premium", "Discount vs Monthly", "12-Mo Saving per Unit"],
+        "rows": [
+          ["Reply.io (Email Volume)", "$35/seat", "$49/seat", "+40.0%", "28.6%", "$168/seat/yr"],
+          ["Expandi (Launch, 11–24 accts)", "$59/acct", "$79/acct", "+33.9%", "25.3%", "$240/acct/yr"],
+          ["Snov.io (Starter)", "$36.75 flat", "$49 flat", "+33.3%", "25.0%", "$147/yr"],
+          ["Expandi (Studio, 2–10 accts)", "$69/acct", "$89/acct", "+29.0%", "22.5%", "$240/acct/yr"],
+          ["Yesware (Pro)", "$15/seat", "$19/seat", "+26.7%", "21.1%", "$48/seat/yr"],
+          ["Expandi (Solo, 1 acct)", "$79/acct", "$99/acct", "+25.3%", "20.2%", "$240/acct/yr"],
+          ["Saleshandy (Starter)", "$34 flat", "$41 flat", "+20.6%", "17.1%", "$84/yr"],
+          ["Mailshake (Starter)", "$25/seat", "$29/seat", "+16.0%", "13.8%", "$48/seat/yr"],
+          ["SalesBlink (Starter)", "$25 flat", "$29 flat", "+16.0%", "13.8%", "$48/yr"],
+          ["HeyReach (Growth)", "$72/seat (qtr)", "$79/sender", "+9.7%", "8.9%", "$84/sender/yr eq."]
+        ]
+      },
+      "bullets": [
+        "At 10 seats, staying on Reply.io monthly ($490/mo) instead of annual ($350/mo) adds $1,680/yr in pure billing overhead; at 25 seats, the gap widens to $4,200/yr ($14,700 vs $10,500).",
+        "At 10 Studio accounts on Expandi, annual billing ($690/mo) saves $2,400/yr compared with monthly billing ($890/mo).",
+        "Only pay the monthly premium during an initial 1-to-2 month pilot; once reply rates and workflow fit are validated, locking annual terms pays back quickly on Reply.io, Snov.io, and Expandi."
+      ]
+    },
+    {
+      "heading": "LinkedIn Sender Add-Ons & Multi-Channel Stack Costs",
+      "paragraphs": [
+        "LinkedIn automation changes outbound economics completely because vendors price by connected LinkedIn account or sender rather than shared email seats. Adding even one LinkedIn sender routinely doubles or triples a starter email sequencing bill.",
+        "Three verified rate cards isolate LinkedIn sender costs directly: Expandi, HeyReach, and Snov.io (via its +$69/mo LinkedIn slot add-on)."
+      ],
+      "table": {
+        "headers": ["LinkedIn Configuration", "1 Sender", "5 Senders", "10 Senders", "25 Senders", "Effective Cost / Sender at 25"],
+        "rows": [
+          ["Snov.io Starter ($36.75 annual) + LinkedIn ($69/slot)", "$105.75/mo", "$381.75/mo", "$726.75/mo", "$1,761.75/mo*", "$70.47/sender"],
+          ["Expandi Annual (Solo / Studio / Launch)", "$79/mo", "$345/mo", "$690/mo", "$1,475/mo floor*", "$59.00/sender floor"],
+          ["Expandi Monthly (Solo / Studio / Launch)", "$99/mo", "$445/mo", "$890/mo", "$1,975/mo floor*", "$79.00/sender floor"],
+          ["HeyReach Growth Quarterly / Agency Flat", "$72/mo", "$360/mo", "$720/mo", "$999/mo (Agency)", "$39.96/sender"],
+          ["HeyReach Growth Monthly / Agency Flat", "$79/mo", "$395/mo", "$790/mo", "$999/mo (Agency)", "$39.96/sender"]
+        ]
+      },
+      "bullets": [
+        "Notes on 25-sender column: Snov.io figure illustrates 1 Starter base ($36.75) plus 25 slots x $69 without accounting for higher plan requirements; Expandi figure reflects the 11–24 account Launch rate as a floor because pricing above 24 accounts is not published.",
+        "Agency crossover: HeyReach Agency ($999/mo flat for 25–50 senders) drops unit cost to $39.96/sender at 25 senders and $19.98/sender at 50 senders, making it far cheaper than linear per-sender billing once you pass 13–14 active senders.",
+        "HeyReach also lists an Unlimited plan at $2,999/mo; comparing it against Agency ($999/mo) makes sense only if you manage well beyond 50 active LinkedIn senders."
+      ]
+    },
+    {
+      "heading": "Free Tiers, Credits, and Upgrade Triggers",
+      "paragraphs": [
+        "Four of the 12 vendors offer freemium entry tiers, making low-risk testing practical before committing to annual contracts. However, free tiers cap recipients or credits tightly, and paid tiers frequently step up sharply when dialers, higher contact caps, or enterprise controls are needed."
+      ],
+      "bullets": [
+        "Apollo.io free tier includes 900 credits; Basic ($49/seat/mo annual) lifts allowance to 30,000 credits, and Professional ($79/seat/mo annual) expands to 48,000 credits.",
+        "Mixmax free tier caps outreach at 50 recipients/mo; SMB is $29/user/mo, while higher tiers jump to $89–$129/user/mo (a 3.1x to 4.4x step-up).",
+        "Yesware includes a free forever tier; Pro is $15/seat/mo annual ($19 monthly), Premium is $45 monthly, and Enterprise is $85 monthly.",
+        "Snov.io offers a free trial/starter tier; Pro S jumps to $89.25/mo annual ($119 monthly), plus +$69/mo for each LinkedIn slot ($158.25/mo combined on annual Pro S + 1 slot).",
+        "Klenty Startup ($100/mo billed annually) covers 8k prospects, and adding Dialer + Call Intelligence doubles the bill to $200/mo (+$100/mo).",
+        "QuickMail Basic ($49/mo) limits uploaded contacts to 1,000; moving to 25,000 contacts requires Pro ($99/mo), and running 2 workspaces requires Expert ($299/mo).",
+        "Mailshake scales per user from Starter ($25/$29) to Email Outreach ($45/$49) and full Sales Engagement ($85/$99)—a 3.4x annual jump from entry to top tier.",
+        "Saleshandy scales flat tiers from Starter ($34/$41) to Pro ($76/$99) and Scale ($149/$189), while SalesBlink scales from Starter ($25/$29) to Growth ($79/$99) and Business ($179/$199)."
+      ]
+    },
+    {
+      "heading": "Procurement Checklist Before Signing",
+      "paragraphs": [
+        "Use the free ReachScoter directory and budget calculator to model your team's seat count alongside cold-email infrastructure costs. Teams needing an offline spreadsheet can also download the optional $12 one-time Pro 5-sheet live-formula Excel Workbook."
+      ],
+      "bullets": [
+        "Confirm the limiting billing unit first: seat, connected email inbox, LinkedIn sender account, monthly active contact, or uploaded prospect record.",
+        "Check flat-tier team limits in writing before purchasing SalesBlink, Saleshandy, Snov.io, QuickMail, or Klenty for 5+ reps.",
+        "Price required add-ons upfront—especially Klenty Dialer (+$100/mo) and Snov.io LinkedIn slots (+$69/mo per slot).",
+        "Run a 1-month or 2-month paid pilot before committing to annual terms, except where vendors charge identical monthly and annual entry rates (Apollo.io, Klenty, Mixmax, QuickMail).",
+        "Re-benchmark LinkedIn sender volume at 14 senders (HeyReach Agency $999/mo break-even) and above 24 accounts (Expandi Launch band ceiling)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which sales-engagement platform has the lowest verified annual cost for 10 seats?",
+      "a": "Among flat-tier entry plans, SalesBlink Starter is $25/mo annual ($300/yr), Saleshandy Starter is $34/mo annual ($408/yr), Snov.io Starter is $36.75/mo annual ($441/yr), and QuickMail Basic is $49/mo ($588/yr), subject to each plan's prospect, contact, and seat caps. Among strictly per-seat tools, Yesware Pro is lowest at $150/mo annual ($15/seat x 10), followed by Mailshake Starter at $250/mo annual ($25/seat x 10)."
+    },
+    {
+      "q": "At how many seats do flat-tier tools beat Apollo.io Basic or Reply.io?",
+      "a": "At 3 seats, Klenty Startup ($100/mo) and QuickMail Pro ($99/mo) both cost less than Apollo.io Basic ($147/mo annual) and Reply.io Email Volume ($105/mo annual). At 5 seats, Saleshandy Scale ($149/mo annual) costs less than Reply.io ($175/mo annual)."
+    },
+    {
+      "q": "When is HeyReach Agency cheaper than Expandi or HeyReach Growth?",
+      "a": "HeyReach Agency costs $999/mo flat for 25–50 LinkedIn senders. It breaks even below HeyReach Growth quarterly ($72/seat/mo) starting at 14 senders ($1,008 vs $999), and at 25 senders it saves $476/mo compared with Expandi Launch's 11–24 account annual floor ($1,475/mo reference)."
+    },
+    {
+      "q": "Do all sales-engagement tools charge extra for monthly billing?",
+      "a": "No. Apollo.io ($49), Klenty ($100), Mixmax ($29), and QuickMail ($49) list the same entry monthly rate regardless of billing cycle. The other eight verified vendors add between +9.7% (HeyReach Growth monthly vs quarterly) and +40.0% (Reply.io monthly vs annual)."
+    },
+    {
+      "q": "Can I rely on these pricing tables for CAN-SPAM, GDPR, or CASL compliance?",
+      "a": "No. ReachScoter is an informational B2B software pricing and open-source license reference only. It is NOT anti-spam legal compliance certification (CAN-SPAM, GDPR, CASL), data-privacy sign-off, or regulatory advice."
+    }
+  ],
+  "sources": [
+    { "label": "ReachScoter Pricing Directory & Methodology (Verified 2026-12-25)", "url": "https://reachscoter.windseed.app" },
+    { "label": "Apollo.io Pricing", "url": "https://www.apollo.io/pricing" },
+    { "label": "Reply.io Pricing", "url": "https://reply.io/pricing/" },
+    { "label": "Klenty Pricing", "url": "https://www.klenty.com/pricing" },
+    { "label": "Mailshake Pricing", "url": "https://mailshake.com/pricing/" },
+    { "label": "QuickMail Pricing", "url": "https://quickmail.com/pricing" },
+    { "label": "Snov.io Pricing", "url": "https://snov.io/pricing" },
+    { "label": "Mixmax Pricing", "url": "https://www.mixmax.com/pricing" },
+    { "label": "Yesware Pricing", "url": "https://www.yesware.com/pricing/" },
+    { "label": "Saleshandy Pricing", "url": "https://www.saleshandy.com/pricing/" },
+    { "label": "Expandi Pricing", "url": "https://expandi.io/pricing/" },
+    { "label": "HeyReach Pricing", "url": "https://www.heyreach.io/pricing" },
+    { "label": "SalesBlink Pricing", "url": "https://salesblink.io/pricing" },
+    { "label": "Krayin CRM GitHub Repository (MIT)", "url": "https://github.com/krayin/laravel-crm" }
+  ]
+}

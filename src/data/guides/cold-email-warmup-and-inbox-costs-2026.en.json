@@ -1,0 +1,199 @@
+{
+  "slug": "cold-email-warmup-and-inbox-costs-2026",
+  "title": "Cold Email Warm-up & Inbox Infrastructure Costs 2026",
+  "subtitle": "Unlimited-account flat tiers vs per-seat and per-mailbox billing across 3, 10, 20, 50, and 100 mailboxes, with exact crossover math and stack benchmarks.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational B2B software pricing and open-source license reference only, verified on 2026-12-25 from public vendor pricing pages. NOT anti-spam legal compliance certification (CAN-SPAM, GDPR, CASL), data-privacy sign-off, or regulatory advice. Self-hosting infrastructure, domain purchases, mailbox hosting, taxes, and overage credits are outside vendor software list prices.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Per-Mailbox Billing Breaks Budgets Past 10 Inboxes",
+      "paragraphs": [
+        "ReachScoter catalogs 34 platforms in the cold-email-infra category (within a 182-platform directory). Nine publish verified 2026 USD rate cards covering three distinct pricing models: unlimited-account or flat-tier subscriptions (Instantly, Smartlead, Warmbox bundles, GlockApps, ZeroBounce), per-seat multichannel software (lemlist), and per-mailbox warm-up tools (Mailreach, Warmup Inbox, Folderly).",
+        "At 3 mailboxes, per-mailbox tools look approachable—Warmup Inbox Basic is $45/mo and Mailreach is $58.50/mo. By 100 mailboxes, the pricing gap becomes extreme: Smartlead Base ($39/mo) or Instantly Growth ($47/mo) stays flat on account count (subject to send-volume limits), whereas Warmup Inbox reaches $1,500/mo ($18,000/yr), Mailreach reaches $1,950/mo ($23,400/yr), and Folderly reaches $9,600/mo ($115,200/yr).",
+        "Because outbound teams usually pair a sender with placement testing and email verification, this guide models both standalone tools and realistic combined flat-tier stacks across 3, 10, 20, 50, and 100 mailboxes."
+      ],
+      "bullets": [
+        "Lowest unlimited-account sender baseline: Smartlead Base at $39/mo ($468/yr), followed by Instantly Growth at $47/mo ($564/yr, 5k emails/mo, unlimited accounts).",
+        "Fastest crossover: Smartlead Base ($39/mo) beats both Warmup Inbox Basic ($15/mb) and Mailreach ($19.50/mb) starting at 3 mailboxes ($45 and $58.50 vs $39).",
+        "Combined flat-tier stack crossover: Instantly Growth ($47) + GlockApps Essential ($59) + ZeroBounce ONE ($99) = $205/mo total, which beats standalone Mailreach ($19.50/mb) at 11 mailboxes ($214.50) and Warmup Inbox Basic ($15/mb) at 14 mailboxes ($210).",
+        "Warmbox bundle anomaly: Solo is $15/mo annual ($19 monthly) for 1 inbox, yet Start-up ($69 annual / $79 monthly for 3 inboxes = $23.00/$26.33 per inbox) and Growth ($139 for 6 inboxes = $23.17 per inbox) cost more per inbox than Solo.",
+        "Clean-SPDX open-source options: listmonk (24,838 stars, AGPL-3.0), Postal (17,044 stars, MIT), BillionMail (16,575 stars, AGPL-3.0), and SendPortal (2,197 stars, MIT) offer self-hosted alternatives without per-mailbox SaaS fees."
+      ]
+    },
+    {
+      "heading": "All 9 Verified Cold-Email Infrastructure Rate Cards (2026 USD)",
+      "paragraphs": [
+        "Every figure below is taken directly from the verified 2026-12-25 ReachScoter rate cards. Note that cold-email infrastructure spans sending, warm-up, inbox placement diagnostics, and email validation—tools solve overlapping but distinct jobs, so verify feature scope before replacing one vendor with another."
+      ],
+      "table": {
+        "headers": ["Platform (Slug)", "Primary Job", "Billing Model", "Entry Plan", "Annual / Mo Eq.", "Monthly", "Verified Limits & Add-On Notes"],
+        "rows": [
+          ["Instantly (instantly-ai)", "Cold email & accounts", "Flat tier", "Growth", "$47 flat", "$47 flat", "5k emails/mo, unlimited accounts; Hypergrowth $107 (125k emails); Light Speed $358 (500k)."],
+          ["Smartlead (smartlead-ai)", "Cold email & accounts", "Flat tier", "Base", "$39 flat", "$39 flat", "Starts at $39/mo; higher volume tiers add active leads & emails ($59/mo+)."],
+          ["Warmbox (warmbox)", "Inbox warm-up", "Flat bundle", "Solo", "$15 (1 inbox)", "$19 (1 inbox)", "Start-up $69/$79 (3 inboxes); Growth $139 (6 inboxes). Public cap: 6 inboxes."],
+          ["GlockApps (glockapps)", "Placement testing", "Flat tier", "Essential", "$59 flat", "$59 flat", "Free starter tier ($0); Essential $708/yr; Growth $99/mo; Enterprise $129/mo."],
+          ["ZeroBounce (zerobounce)", "Email validation", "Flat / PAYG", "ZeroBounce ONE", "$99 flat", "$99 flat", "PAYG validation starts at $39 for 2,000 email credits ($19.50 per 1k)."],
+          ["lemlist (lemlist)", "Multichannel outreach", "Per seat", "Email Pro", "$55/seat", "$69/seat", "Multichannel Expert $87/$109/user/mo; enrichment add-on from $16/$20."],
+          ["Mailreach (mailreach)", "Inbox warm-up", "Per mailbox", "Email Warmer", "$19.50/mb", "$19.50/mb", "Warm-up per mailbox; spam-test credits billed separately."],
+          ["Warmup Inbox (warmupinbox)", "Inbox warm-up", "Per mailbox", "Basic", "$15/mb", "$15/mb", "$180/yr per inbox (75 warmup/day); Pro $49/inbox/mo; Max $79/inbox/mo."],
+          ["Folderly (folderly)", "Warm-up & placement", "Per mailbox", "Warm-up & Placement", "$96/mb", "$96/mb", "Billed annually; standalone placement testing starts at $79/mo ($799/yr)."]
+        ]
+      }
+    },
+    {
+      "heading": "Mailbox Scaling Matrix: 3, 10, 20, 50, and 100 Mailboxes (Monthly USD)",
+      "paragraphs": [
+        "The table below compares monthly run-rate USD spend at five common sending footprints: 3 (founder/pilot), 10 (small SDR pod), 20 (growing outbound engine), 50 (multi-domain agency or mid-market team), and 100 (high-volume outreach operation).",
+        "Two important caveats apply. First, flat-tier sending plans still scale by monthly email sends or active leads (for example, Instantly Growth caps sends at 5k emails/mo before jumping to Hypergrowth $107/mo for 125k emails). Second, lemlist bills per user/seat ($55 annual / $69 monthly), NOT strictly per mailbox: the lemlist rows show the 1:1 seat-to-mailbox equivalent purely for scaling comparison. A single user connecting multiple mailboxes pays one seat fee ($55/$69), whereas a team adding one seat per mailbox pays the linear totals below."
+      ],
+      "table": {
+        "headers": ["Platform / Tier", "Billing Basis", "3 Mailboxes", "10 Mailboxes", "20 Mailboxes", "50 Mailboxes", "100 Mailboxes"],
+        "rows": [
+          ["Smartlead (Base)", "Flat (volume tiered)", "$39", "$39*", "$39*", "$39*", "$39*"],
+          ["Instantly (Growth)", "Flat (5k emails/mo)", "$47", "$47*", "$47*", "$47*", "$47*"],
+          ["Instantly (Hypergrowth)", "Flat (125k emails/mo)", "$107", "$107", "$107", "$107", "$107"],
+          ["GlockApps (Free / Essential)", "Flat tier", "$0 / $59", "$0 / $59", "$0 / $59", "$0 / $59", "$0 / $59"],
+          ["ZeroBounce (PAYG 2k / ONE)", "PAYG / Flat", "$39 / $99", "$39 / $99", "$39 / $99", "$39 / $99", "$39 / $99"],
+          ["Warmbox (Annual bundles)", "Flat bundle (max 6)", "$69 (Start-up)", "Quote (>6 mb)", "Quote (>6 mb)", "Quote (>6 mb)", "Quote (>6 mb)"],
+          ["Warmup Inbox (Basic)", "Per mailbox ($15)", "$45", "$150", "$300", "$750", "$1,500"],
+          ["Mailreach (Email Warmer)", "Per mailbox ($19.50)", "$58.50", "$195", "$390", "$975", "$1,950"],
+          ["lemlist Email Pro (Annual, 1:1 seat)", "Per seat ($55)", "$165", "$550", "$1,100", "$2,750", "$5,500"],
+          ["lemlist Email Pro (Monthly, 1:1 seat)", "Per seat ($69)", "$207", "$690", "$1,380", "$3,450", "$6,900"],
+          ["Folderly (Warm-up & Placement)", "Per mailbox ($96)", "$288", "$960", "$1,920", "$4,800", "$9,600"]
+        ]
+      },
+      "bullets": [
+        "Asterisk (*) reminder: At 20 to 100 mailboxes, send volume usually outgrows Instantly Growth (5k emails/mo). Upgrading to Hypergrowth ($107/mo, 125k emails/mo) or Light Speed ($358/mo, 500k emails/mo) still undercuts every per-mailbox warm-up vendor at 20+ mailboxes.",
+        "Warmbox Growth ($139/mo) covers 6 inboxes ($23.17/inbox/mo); no public tier is published above 6 inboxes, so 10–100 mailbox teams require custom quotes.",
+        "Folderly also offers standalone placement testing starting at $79/mo ($799/yr), avoiding the $96/mailbox/mo warm-up multiplier if you only want diagnostics."
+      ]
+    },
+    {
+      "heading": "Annualized 12-Month Cost Shock: 10 to 100 Mailboxes",
+      "paragraphs": [
+        "Per-mailbox pricing looks deceptively modest on a monthly invoice and dramatically steeper on an annual budget review. The table below multiplies verified monthly rates by 12 to show annual software commitments."
+      ],
+      "table": {
+        "headers": ["Tool or Combined Stack", "10 Mailboxes / Yr", "20 Mailboxes / Yr", "50 Mailboxes / Yr", "100 Mailboxes / Yr"],
+        "rows": [
+          ["Smartlead Base ($39/mo)", "$468/yr", "$468/yr", "$468/yr", "$468/yr"],
+          ["Instantly Growth ($47/mo)", "$564/yr", "$564/yr", "$564/yr", "$564/yr"],
+          ["Instantly Hypergrowth ($107/mo)", "$1,284/yr", "$1,284/yr", "$1,284/yr", "$1,284/yr"],
+          ["Lean Flat Stack: Smartlead ($39) + GlockApps ($59) + ZB 2k PAYG ($39)", "$1,644/yr", "$1,644/yr", "$1,644/yr", "$1,644/yr"],
+          ["Full Flat Stack: Instantly Growth ($47) + GlockApps ($59) + ZB ONE ($99)", "$2,460/yr", "$2,460/yr", "$2,460/yr", "$2,460/yr"],
+          ["High-Volume Flat Stack: Instantly Hypergrowth ($107) + GlockApps ($59) + ZB ONE ($99)", "$3,180/yr", "$3,180/yr", "$3,180/yr", "$3,180/yr"],
+          ["Warmup Inbox Basic ($15/mb/mo)", "$1,800/yr", "$3,600/yr", "$9,000/yr", "$18,000/yr"],
+          ["Mailreach Email Warmer ($19.50/mb/mo)", "$2,340/yr", "$4,680/yr", "$11,700/yr", "$23,400/yr"],
+          ["lemlist Email Pro Annual (1:1 seat, $55)", "$6,600/yr", "$13,200/yr", "$33,000/yr", "$66,000/yr"],
+          ["Folderly Warm-up & Placement ($96/mb/mo)", "$11,520/yr", "$23,040/yr", "$57,600/yr", "$115,200/yr"]
+        ]
+      },
+      "bullets": [
+        "At 100 mailboxes, replacing Folderly ($115,200/yr) with the High-Volume Flat Stack ($3,180/yr) frees up $112,020/yr; replacing Mailreach ($23,400/yr) with the Full Flat Stack ($2,460/yr) saves $20,940/yr ($1,745/mo).",
+        "At 100 mailboxes, Smartlead Base + GlockApps Essential + ZeroBounce 2k PAYG ($137/mo = $1,644/yr) saves $16,356/yr ($1,363/mo) versus Warmup Inbox Basic ($1,500/mo = $18,000/yr)."
+      ]
+    },
+    {
+      "heading": "Exact Crossover Math: Flat Tiers vs Per-Mailbox & Per-Seat",
+      "paragraphs": [
+        "Break-even mailbox count equals the flat-tier monthly fee (or combined stack fee) divided by the per-unit monthly rate. Because warm-up tools charge $15 to $96 per mailbox each month, unlimited-account flat plans win almost immediately—even when combined with paid placement testing and list validation."
+      ],
+      "table": {
+        "headers": ["Flat Plan or Stack", "Per-Mailbox / Per-Seat Tool", "Exact Break-Even", "Flat Wins Strictly At", "Cost at Crossover"],
+        "rows": [
+          ["Smartlead Base ($39)", "Folderly Warm-up ($96/mb)", "0.41 mb", "1 mailbox", "$96 vs $39/mo"],
+          ["Instantly Growth ($47)", "Folderly Warm-up ($96/mb)", "0.49 mb", "1 mailbox", "$96 vs $47/mo"],
+          ["Smartlead Base ($39)", "lemlist Email Pro annual ($55/seat)", "0.71 seats", "1 seat", "$55 vs $39/mo"],
+          ["Folderly placement ($79)", "Folderly Warm-up ($96/mb)", "0.82 mb", "1 mailbox", "$96 vs $79/mo"],
+          ["Instantly Growth ($47)", "lemlist Email Pro annual ($55/seat)", "0.85 seats", "1 seat", "$55 vs $47/mo"],
+          ["Smartlead Base ($39)", "Mailreach ($19.50/mb)", "2.00 mb", "3 mailboxes", "$58.50 vs $39/mo (tie at 2)"],
+          ["Instantly Growth ($47)", "Mailreach ($19.50/mb)", "2.41 mb", "3 mailboxes", "$58.50 vs $47/mo"],
+          ["Smartlead Base ($39)", "Warmup Inbox Basic ($15/mb)", "2.60 mb", "3 mailboxes", "$45 vs $39/mo"],
+          ["GlockApps Essential ($59)", "Mailreach ($19.50/mb)", "3.03 mb", "4 mailboxes", "$78 vs $59/mo"],
+          ["Instantly Growth ($47)", "Warmup Inbox Basic ($15/mb)", "3.13 mb", "4 mailboxes", "$60 vs $47/mo"],
+          ["GlockApps Essential ($59)", "Warmup Inbox Basic ($15/mb)", "3.93 mb", "4 mailboxes", "$60 vs $59/mo"],
+          ["Instantly Hypergrowth ($107)", "Mailreach ($19.50/mb)", "5.49 mb", "6 mailboxes", "$117 vs $107/mo"],
+          ["ZeroBounce ONE ($99)", "Mailreach ($19.50/mb)", "5.08 mb", "6 mailboxes", "$117 vs $99/mo"],
+          ["ZeroBounce ONE ($99)", "Warmup Inbox Basic ($15/mb)", "6.60 mb", "7 mailboxes", "$105 vs $99/mo"],
+          ["Instantly Hypergrowth ($107)", "Warmup Inbox Basic ($15/mb)", "7.13 mb", "8 mailboxes", "$120 vs $107/mo"],
+          ["Lean Stack ($137)", "Mailreach ($19.50/mb)", "7.03 mb", "8 mailboxes", "$156 vs $137/mo"],
+          ["Lean Stack ($137)", "Warmup Inbox Basic ($15/mb)", "9.13 mb", "10 mailboxes", "$150 vs $137/mo"],
+          ["Full Stack ($205)", "Mailreach ($19.50/mb)", "10.51 mb", "11 mailboxes", "$214.50 vs $205/mo"],
+          ["Full Stack ($205)", "Warmup Inbox Basic ($15/mb)", "13.67 mb", "14 mailboxes", "$210 vs $205/mo"],
+          ["Instantly Light Speed ($358)", "Mailreach ($19.50/mb)", "18.36 mb", "19 mailboxes", "$370.50 vs $358/mo"],
+          ["Instantly Light Speed ($358)", "Warmup Inbox Basic ($15/mb)", "23.87 mb", "24 mailboxes", "$360 vs $358/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "Annual vs Monthly Gaps, Credits & Hidden Cost Traps",
+      "paragraphs": [
+        "Beyond unit scaling, watch for three recurring budget leaks in cold-email infrastructure: bundle pricing inversions, separate credit meters, and annual-billing commitments."
+      ],
+      "bullets": [
+        "Warmbox per-inbox math: Solo costs $15.00/inbox/mo annual ($19.00 monthly) for 1 inbox. Start-up ($69 annual / $79 monthly for 3 inboxes) equals $23.00/inbox annual ($26.33 monthly)—53% higher per inbox on annual than Solo. Growth ($139 for 6 inboxes) equals $23.17/inbox/mo. Verify exact bundle features before upgrading past Solo.",
+        "lemlist billing premiums: Email Pro monthly ($69) is +25.5% above annual ($55), saving $168/seat/yr on annual. Multichannel Expert jumps to $87 annual / $109 monthly (+25.3%, saving $264/seat/yr), plus enrichment add-on from $16 annual / $20 monthly (+25.0%).",
+        "Separate spam-test credits: Mailreach lists $19.50/mailbox/mo solely for warm-up; spam-test credits are billed separately. Factor that in before comparing against GlockApps' free starter tier ($0) or Essential flat plan ($59/mo, $708/yr).",
+        "ZeroBounce subscription vs PAYG: Pay-As-You-Go validation starts at $39 for 2,000 email credits ($0.0195/email or $19.50/1k). ZeroBounce ONE ($99/mo, $1,188/yr) equals 2.54 batches of 2k PAYG credits (~5,077 emails at the PAYG entry rate), so teams verifying fewer than ~5,000 emails/mo should evaluate PAYG first.",
+        "Warmup Inbox tiers: Basic ($15/inbox/mo, $180/yr per inbox) allows 75 warmup emails/day; Pro jumps 3.3x to $49/inbox/mo and Max hits $79/inbox/mo."
+      ]
+    },
+    {
+      "heading": "Self-Hosted Open-Source Alternatives (Clean-SPDX)",
+      "paragraphs": [
+        "Four clean-SPDX open-source repositories in ReachScoter's cold-email-infra category eliminate per-mailbox SaaS licensing fees altogether. Keep in mind that zero license cost does not mean zero operating cost: self-hosted teams still fund servers, dedicated IPs, DNS authentication, monitoring, and engineering maintenance."
+      ],
+      "table": {
+        "headers": ["Repository", "SPDX License", "GitHub Stars", "Last Push (Verified)", "Notes"],
+        "rows": [
+          ["knadh/listmonk (listmonk)", "AGPL-3.0", "24,838", "2026-12-25", "Self-hosted newsletter and mailing list manager; AGPL-3.0 applies to network modifications."],
+          ["postalserver/postal (Postal)", "MIT", "17,044", "2026-12-18", "Permissive MIT mail delivery server for transactional and outbound SMTP."],
+          ["aaPanel/BillionMail (BillionMail)", "AGPL-3.0", "16,575", "2026-06-11", "Self-hosted mail server and campaign suite; confirm AGPL-3.0 terms for commercial SaaS use."],
+          ["mettle/sendportal (SendPortal)", "MIT", "2,197", "2026-10-22", "Permissive MIT email marketing and campaign platform."]
+        ]
+      },
+      "bullets": [
+        "Across all 14 clean-SPDX repositories tracked by ReachScoter (totaling 202,781 GitHub stars), ambiguous NOASSERTION projects such as twentyhq/twenty, mautic/mautic, and laudspeaker/laudspeaker are excluded.",
+        "To compare custom mailbox counts against flat tiers offline, ReachScoter offers a free web calculator and an optional $12 one-time Pro 5-sheet live-formula Excel Workbook."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At how many mailboxes do Instantly or Smartlead beat Warmup Inbox and Mailreach?",
+      "a": "Smartlead Base ($39/mo) beats both Warmup Inbox Basic ($15/mb) and Mailreach ($19.50/mb) starting at 3 mailboxes ($45 and $58.50 vs $39). Instantly Growth ($47/mo) beats Mailreach at 3 mailboxes ($58.50 vs $47) and Warmup Inbox Basic at 4 mailboxes ($60 vs $47)."
+    },
+    {
+      "q": "Why does Folderly cost $9,600/mo at 100 mailboxes when standalone placement testing is $79/mo?",
+      "a": "Folderly lists Warm-up & Placement at $96/mailbox/mo billed annually ($1,152/yr per mailbox), so 100 mailboxes multiply linearly to $9,600/mo ($115,200/yr). Its standalone placement testing tier is priced separately starting at $79/mo ($799/yr)."
+    },
+    {
+      "q": "Is lemlist really $5,500/mo at 100 mailboxes?",
+      "a": "Only under a 1:1 seat-to-mailbox assumption. lemlist Email Pro bills per user/seat ($55/user/mo annual, $69 monthly). If one user operates multiple sending mailboxes within vendor account limits, you pay per user rather than per mailbox; if you buy 100 seats, annual billing equals $5,500/mo ($66,000/yr)."
+    },
+    {
+      "q": "Should a team with 10 mailboxes buy ZeroBounce ONE ($99/mo) or Pay-As-You-Go ($39 for 2k credits)?",
+      "a": "PAYG starts at $39 for 2,000 email credits ($19.50 per 1,000). Spending $99/mo on ZeroBounce ONE matches roughly 2.54 entry PAYG packs (~5,077 credits at entry pricing). Low-volume or sporadic verification teams usually spend less with PAYG."
+    },
+    {
+      "q": "Does using flat-tier warm-up or validation tools guarantee legal compliance?",
+      "a": "No. ReachScoter provides informational B2B software pricing and open-source license references only. It is NOT anti-spam legal compliance certification (CAN-SPAM, GDPR, CASL), data-privacy sign-off, or regulatory advice."
+    }
+  ],
+  "sources": [
+    { "label": "ReachScoter Pricing Directory & Methodology (Verified 2026-12-25)", "url": "https://reachscoter.windseed.app" },
+    { "label": "Instantly Pricing", "url": "https://instantly.ai/pricing" },
+    { "label": "Smartlead Pricing", "url": "https://www.smartlead.ai/pricing" },
+    { "label": "Warmbox Pricing", "url": "https://www.warmbox.ai/pricing" },
+    { "label": "GlockApps Pricing", "url": "https://glockapps.com/pricing/" },
+    { "label": "ZeroBounce Validation Pricing", "url": "https://www.zerobounce.net/email-validation-pricing/" },
+    { "label": "lemlist Pricing", "url": "https://www.lemlist.com/pricing" },
+    { "label": "Mailreach Pricing", "url": "https://www.mailreach.co/pricing" },
+    { "label": "Warmup Inbox Pricing", "url": "https://www.warmupinbox.com/pricing" },
+    { "label": "Folderly Pricing", "url": "https://folderly.com/pricing" },
+    { "label": "listmonk GitHub Repository (AGPL-3.0)", "url": "https://github.com/knadh/listmonk" },
+    { "label": "Postal GitHub Repository (MIT)", "url": "https://github.com/postalserver/postal" },
+    { "label": "BillionMail GitHub Repository (AGPL-3.0)", "url": "https://github.com/aaPanel/BillionMail" },
+    { "label": "SendPortal GitHub Repository (MIT)", "url": "https://github.com/mettle/sendportal" }
+  ]
+}

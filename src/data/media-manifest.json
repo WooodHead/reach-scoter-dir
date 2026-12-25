@@ -1,0 +1,1094 @@
+{
+  "11x-ai": {
+    "logo": "/media/items/logos/11x-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/11x-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "aimfox": {
+    "logo": "/media/items/logos/aimfox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/aimfox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "aisdr": {
+    "logo": "/media/items/logos/aisdr.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/aisdr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "albacross": {
+    "logo": "/media/items/logos/albacross.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/albacross.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "allegrow": {
+    "logo": "/media/items/logos/allegrow.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/allegrow.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ample-outplay": {
+    "logo": "/media/items/logos/ample-outplay.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/ample-outplay.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "amplemarket": {
+    "logo": "/media/items/logos/amplemarket.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/amplemarket.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "anyleads": {
+    "logo": "/media/items/logos/anyleads.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/anyleads.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "apollo-io": {
+    "logo": "/media/items/logos/apollo-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/apollo-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "artisan-ai": {
+    "logo": "/media/items/logos/artisan-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/artisan-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "attention-tech": {
+    "logo": "/media/items/logos/attention-tech.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/attention-tech.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autobound": {
+    "logo": "/media/items/logos/autobound.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/autobound.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "aviso-ai": {
+    "logo": "/media/items/logos/aviso-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/aviso-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "avoma": {
+    "logo": "/media/items/logos/avoma.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/avoma.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "balto": {
+    "logo": "/media/items/logos/balto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/balto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bettercontact": {
+    "logo": "/media/items/logos/bettercontact.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bettercontact.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "billionmail-oss": {
+    "logo": "/media/items/logos/billionmail-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/billionmail-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "bluedot-hq": {
+    "logo": "/media/items/logos/bluedot-hq.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bluedot-hq.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bombora": {
+    "logo": "/media/items/logos/bombora.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/bombora.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "boostup-ai": {
+    "logo": "/media/items/logos/boostup-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/boostup-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bouncer": {
+    "logo": "/media/items/logos/bouncer.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bouncer.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bread-crumbs": {
+    "logo": "/media/items/logos/bread-crumbs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bread-crumbs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "builtwith": {
+    "logo": "/media/items/logos/builtwith.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/builtwith.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "caliber-mind": {
+    "logo": "/media/items/logos/caliber-mind.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/caliber-mind.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cargo-ops": {
+    "logo": "/media/items/logos/cargo-ops.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cargo-ops.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "champify": {
+    "logo": "/media/items/logos/champify.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/champify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chili-piper": {
+    "logo": "/media/items/logos/chili-piper.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/chili-piper.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chorus-ai": {
+    "logo": "/media/items/logos/chorus-ai.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/chorus-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "circleback": {
+    "logo": "/media/items/logos/circleback.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/circleback.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "claap": {
+    "logo": "/media/items/logos/claap.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/claap.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clay-com": {
+    "logo": "/media/items/logos/clay-com.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clay-com.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clearout": {
+    "logo": "/media/items/logos/clearout.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/clearout.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cognism": {
+    "logo": "/media/items/logos/cognism.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cognism.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "common-room": {
+    "logo": "/media/items/logos/common-room.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/common-room.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "contactout": {
+    "logo": "/media/items/logos/contactout.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/contactout.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "coresignal": {
+    "logo": "/media/items/logos/coresignal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/coresignal.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "corteza-oss": {
+    "logo": "/media/items/logos/corteza-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/corteza-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "cresta": {
+    "logo": "/media/items/logos/cresta.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cresta.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "crustdata": {
+    "logo": "/media/items/logos/crustdata.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/crustdata.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "datagma": {
+    "logo": "/media/items/logos/datagma.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/datagma.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dealfront": {
+    "logo": "/media/items/logos/dealfront.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dealfront.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "debounce": {
+    "logo": "/media/items/logos/debounce.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/debounce.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "default-com": {
+    "logo": "/media/items/logos/default-com.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/default-com.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "demandbase": {
+    "logo": "/media/items/logos/demandbase.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/demandbase.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "demodesk": {
+    "logo": "/media/items/logos/demodesk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/demodesk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "disco-like": {
+    "logo": "/media/items/logos/disco-like.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/disco-like.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dittofeed-oss": {
+    "logo": "/media/items/logos/dittofeed-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/dittofeed-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "dooly": {
+    "logo": "/media/items/logos/dooly.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dooly.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "drift-sales": {
+    "logo": "/media/items/logos/drift-sales.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/drift-sales.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dripify": {
+    "logo": "/media/items/logos/dripify.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/dripify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dropcontact": {
+    "logo": "/media/items/logos/dropcontact.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dropcontact.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "emailbison": {
+    "logo": "/media/items/logos/emailbison.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/emailbison.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "espocrm-oss": {
+    "logo": "/media/items/logos/espocrm-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/espocrm-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "evaboot": {
+    "logo": "/media/items/logos/evaboot.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/evaboot.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "expandi": {
+    "logo": "/media/items/logos/expandi.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/expandi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "factors-ai": {
+    "logo": "/media/items/logos/factors-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/factors-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "faster-whisper-oss": {
+    "logo": "/media/items/logos/faster-whisper-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/faster-whisper-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "fathom-video": {
+    "logo": "/media/items/logos/fathom-video.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fathom-video.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fellow-app": {
+    "logo": "/media/items/logos/fellow-app.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fellow-app.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fireflies-ai": {
+    "logo": "/media/items/logos/fireflies-ai.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fireflies-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "floqer": {
+    "logo": "/media/items/logos/floqer.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/floqer.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "folderly": {
+    "logo": "/media/items/logos/folderly.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/folderly.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fullenrich": {
+    "logo": "/media/items/logos/fullenrich.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fullenrich.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "glockapps": {
+    "logo": "/media/items/logos/glockapps.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/glockapps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gmass": {
+    "logo": "/media/items/logos/gmass.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gmass.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gong-io": {
+    "logo": "/media/items/logos/gong-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gong-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "grain-co": {
+    "logo": "/media/items/logos/grain-co.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/grain-co.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "granola-so": {
+    "logo": "/media/items/logos/granola-so.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/granola-so.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "groove-clari": {
+    "logo": "/media/items/logos/groove-clari.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/groove-clari.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "heyreach": {
+    "logo": "/media/items/logos/heyreach.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/heyreach.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hunter-io": {
+    "logo": "/media/items/logos/hunter-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hunter-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hyperbound": {
+    "logo": "/media/items/logos/hyperbound.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hyperbound.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inboxally": {
+    "logo": "/media/items/logos/inboxally.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/inboxally.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "infraforge": {
+    "logo": "/media/items/logos/infraforge.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/infraforge.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inframail": {
+    "logo": "/media/items/logos/inframail.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inframail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "instantly-ai": {
+    "logo": "/media/items/logos/instantly-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/instantly-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jamie-ai": {
+    "logo": "/media/items/logos/jamie-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jamie-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jiminny": {
+    "logo": "/media/items/logos/jiminny.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jiminny.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kaspr": {
+    "logo": "/media/items/logos/kaspr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kaspr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kickbox": {
+    "logo": "/media/items/logos/kickbox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kickbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kixie": {
+    "logo": "/media/items/logos/kixie.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kixie.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "klenty": {
+    "logo": "/media/items/logos/klenty.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/klenty.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "koala-intent": {
+    "logo": "/media/items/logos/koala-intent.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/koala-intent.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "koncert": {
+    "logo": "/media/items/logos/koncert.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/koncert.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "krayin-oss": {
+    "logo": "/media/items/logos/krayin-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/krayin-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "krisp-ai": {
+    "logo": "/media/items/logos/krisp-ai.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/krisp-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lavender-ai": {
+    "logo": "/media/items/logos/lavender-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lavender-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lead411": {
+    "logo": "/media/items/logos/lead411.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lead411.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "leadfeeder": {
+    "logo": "/media/items/logos/leadfeeder.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/leadfeeder.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "leadinfo": {
+    "logo": "/media/items/logos/leadinfo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/leadinfo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "leadmagic": {
+    "logo": "/media/items/logos/leadmagic.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/leadmagic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lemlist": {
+    "logo": "/media/items/logos/lemlist.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lemlist.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "linkedhelper": {
+    "logo": "/media/items/logos/linkedhelper.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/linkedhelper.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "listmonk-oss": {
+    "logo": "/media/items/logos/listmonk-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/listmonk-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "longevity-alt-oct": {
+    "logo": "/media/items/logos/longevity-alt-oct.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/longevity-alt-oct.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lusha": {
+    "logo": "/media/items/logos/lusha.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lusha.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "maildoso": {
+    "logo": "/media/items/logos/maildoso.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/maildoso.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailforge": {
+    "logo": "/media/items/logos/mailforge.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailforge.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailreach": {
+    "logo": "/media/items/logos/mailreach.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailreach.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailreef": {
+    "logo": "/media/items/logos/mailreef.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailreef.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailscale": {
+    "logo": "/media/items/logos/mailscale.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailscale.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailshake": {
+    "logo": "/media/items/logos/mailshake.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailshake.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "meetgeek": {
+    "logo": "/media/items/logos/meetgeek.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/meetgeek.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "meetily-oss": {
+    "logo": "/media/items/logos/meetily-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/meetily-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "meetrecord": {
+    "logo": "/media/items/logos/meetrecord.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/meetrecord.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "millionverifier": {
+    "logo": "/media/items/logos/millionverifier.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/millionverifier.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mixmax": {
+    "logo": "/media/items/logos/mixmax.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mixmax.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "modjo": {
+    "logo": "/media/items/logos/modjo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/modjo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "momentum-io": {
+    "logo": "/media/items/logos/momentum-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/momentum-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mystrika": {
+    "logo": "/media/items/logos/mystrika.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mystrika.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nooks-ai": {
+    "logo": "/media/items/logos/nooks-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nooks-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "octopus-crm": {
+    "logo": "/media/items/logos/octopus-crm.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/octopus-crm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "orum": {
+    "logo": "/media/items/logos/orum.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/orum.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "otter-ai": {
+    "logo": "/media/items/logos/otter-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/otter-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "outreach-io": {
+    "logo": "/media/items/logos/outreach-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/outreach-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "overloop": {
+    "logo": "/media/items/logos/overloop.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/overloop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "people-ai": {
+    "logo": "/media/items/logos/people-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/people-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "persana-ai": {
+    "logo": "/media/items/logos/persana-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/persana-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "phantombuster": {
+    "logo": "/media/items/logos/phantombuster.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/phantombuster.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pocus": {
+    "logo": "/media/items/logos/pocus.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pocus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "postal-oss": {
+    "logo": "/media/items/logos/postal-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/postal-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "primeforge": {
+    "logo": "/media/items/logos/primeforge.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/primeforge.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "prospeo": {
+    "logo": "/media/items/logos/prospeo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/prospeo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "proxycurl": {
+    "logo": "/media/items/logos/proxycurl.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/proxycurl.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pyannote-oss": {
+    "logo": "/media/items/logos/pyannote-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/pyannote-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "qualified": {
+    "logo": "/media/items/logos/qualified.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/qualified.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quickmail": {
+    "logo": "/media/items/logos/quickmail.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/quickmail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rb2b": {
+    "logo": "/media/items/logos/rb2b.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rb2b.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "reachinbox": {
+    "logo": "/media/items/logos/reachinbox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/reachinbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "read-ai": {
+    "logo": "/media/items/logos/read-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/read-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "regie-ai": {
+    "logo": "/media/items/logos/regie-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/regie-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "reply-io": {
+    "logo": "/media/items/logos/reply-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/reply-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "revenue-hero": {
+    "logo": "/media/items/logos/revenue-hero.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/revenue-hero.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rocketreach": {
+    "logo": "/media/items/logos/rocketreach.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rocketreach.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rollworks": {
+    "logo": "/media/items/logos/rollworks.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rollworks.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rox-com": {
+    "logo": "/media/items/logos/rox-com.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rox-com.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "salesblink": {
+    "logo": "/media/items/logos/salesblink.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/salesblink.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "saleshandy": {
+    "logo": "/media/items/logos/saleshandy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/saleshandy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "salesken": {
+    "logo": "/media/items/logos/salesken.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/salesken.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "salesloft": {
+    "logo": "/media/items/logos/salesloft.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/salesloft.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "scaledmail": {
+    "logo": "/media/items/logos/scaledmail.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/scaledmail.jpg",
+    "previewSource": "og-image"
+  },
+  "scratchpad": {
+    "logo": "/media/items/logos/scratchpad.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/scratchpad.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "seamless-ai": {
+    "logo": "/media/items/logos/seamless-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/seamless-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "second-nature": {
+    "logo": "/media/items/logos/second-nature.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/second-nature.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sembly-ai": {
+    "logo": "/media/items/logos/sembly-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sembly-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sendportal-oss": {
+    "logo": "/media/items/logos/sendportal-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/sendportal-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "skrapp": {
+    "logo": "/media/items/logos/skrapp.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/skrapp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smartlead-ai": {
+    "logo": "/media/items/logos/smartlead-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/smartlead-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smartsenders": {
+    "logo": "/media/items/logos/smartsenders.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/smartsenders.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snitcher": {
+    "logo": "/media/items/logos/snitcher.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/snitcher.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snov-io": {
+    "logo": "/media/items/logos/snov-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/snov-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spiky-ai": {
+    "logo": "/media/items/logos/spiky-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spiky-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storeleads": {
+    "logo": "/media/items/logos/storeleads.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storeleads.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "suitecrm-oss": {
+    "logo": "/media/items/logos/suitecrm-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/suitecrm-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "supernormal": {
+    "logo": "/media/items/logos/supernormal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/supernormal.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sweep-io": {
+    "logo": "/media/items/logos/sweep-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sweep-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sybill-ai": {
+    "logo": "/media/items/logos/sybill-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sybill-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "terminus-abm": {
+    "logo": "/media/items/logos/terminus-abm.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/terminus-abm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tldv-io": {
+    "logo": "/media/items/logos/tldv-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tldv-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trellus-ai": {
+    "logo": "/media/items/logos/trellus-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/trellus-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "twain-ai": {
+    "logo": "/media/items/logos/twain-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/twain-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "unify-gtm": {
+    "logo": "/media/items/logos/unify-gtm.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/unify-gtm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "uplead": {
+    "logo": "/media/items/logos/uplead.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/uplead.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "uplead-alt-wiza": {
+    "logo": "/media/items/logos/uplead-alt-wiza.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/uplead-alt-wiza.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "usergems": {
+    "logo": "/media/items/logos/usergems.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/usergems.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vectors-ai": {
+    "logo": "/media/items/logos/vectors-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vectors-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vexa-oss": {
+    "logo": "/media/items/logos/vexa-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/vexa-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "voila-norbert": {
+    "logo": "/media/items/logos/voila-norbert.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/voila-norbert.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "waalaxy": {
+    "logo": "/media/items/logos/waalaxy.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/waalaxy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "warmbox": {
+    "logo": "/media/items/logos/warmbox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/warmbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "warmly-ai": {
+    "logo": "/media/items/logos/warmly-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/warmly-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "warmupinbox": {
+    "logo": "/media/items/logos/warmupinbox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/warmupinbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "warmy-io": {
+    "logo": "/media/items/logos/warmy-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/warmy-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "whisperx-oss": {
+    "logo": "/media/items/logos/whisperx-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/whisperx-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "winn-ai": {
+    "logo": "/media/items/logos/winn-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/winn-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "woodpecker-co": {
+    "logo": "/media/items/logos/woodpecker-co.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/woodpecker-co.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yesware": {
+    "logo": "/media/items/logos/yesware.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yesware.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yet-another-mm": {
+    "logo": "/media/items/logos/yet-another-mm.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yet-another-mm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yoodli": {
+    "logo": "/media/items/logos/yoodli.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yoodli.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zapmail": {
+    "logo": "/media/items/logos/zapmail.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zapmail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zerobounce": {
+    "logo": "/media/items/logos/zerobounce.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zerobounce.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoominfo": {
+    "logo": "/media/items/logos/zoominfo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zoominfo.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

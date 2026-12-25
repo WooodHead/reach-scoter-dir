@@ -1,0 +1,199 @@
+{
+  "slug": "cold-email-warmup-and-inbox-costs-2026",
+  "title": "2026 陌生邮件邮箱培育与发信基础设施成本指南",
+  "subtitle": "对比不限账号固定套餐、按席位工具与按邮箱计费工具在 3、10、20、50、100 个邮箱规模下的月费、年费与交叉点。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅为 B2B 软件公开价格与开源协议的信息参考，核实日期为 2026-12-25。本文不构成反垃圾邮件法律合规认证（CAN-SPAM、GDPR、CASL）、数据隐私审签或监管意见。自建服务器、域名购买、邮箱托管、税费与超额点数均未计入软件官方标价。",
+  "sections": [
+    {
+      "heading": "核心结论：超过 10 个邮箱后，按邮箱计费迅速失控",
+      "paragraphs": [
+        "ReachScoter 在总计 182 个平台中收录了 34 个冷邮件基础设施工具，其中 9 家公布了 2026 年美元价目表。它们分为三种计费方式：不限账号或固定档位订阅（Instantly、Smartlead、Warmbox 组合包、GlockApps、ZeroBounce）、按席位多渠道软件（lemlist），以及按邮箱数量计费的邮箱培育工具（Mailreach、Warmup Inbox、Folderly）。",
+        "只有 3 个邮箱时，按邮箱收费看起来不算贵：Warmup Inbox 基础版为 45 美元/月，Mailreach 为 58.50 美元/月。一旦扩展到 100 个邮箱，成本差距急剧拉大：Smartlead 基础版（39 美元/月）与 Instantly Growth（47 美元/月）不按邮箱数加价（仍受发信量限制），而 Warmup Inbox 升至 1,500 美元/月（18,000 美元/年），Mailreach 升至 1,950 美元/月（23,400 美元/年），Folderly 更是高达 9,600 美元/月（115,200 美元/年）。",
+        "实际业务通常同时需要发信工具、收件箱送达检测与邮箱有效性验证。本指南同时测算单一工具与固定套餐组合在 3、10、20、50 和 100 个邮箱下的成本。"
+      ],
+      "bullets": [
+        "不限账号发信最低基线：Smartlead Base 起价 $39/月（$468/年），Instantly Growth 起价 $47/月（$564/年，含 5k 封/月、不限邮箱账号）。",
+        "最快交叉点：从 3 个邮箱起，Smartlead Base（$39/月）就同时低于 Warmup Inbox Basic（$45/月）和 Mailreach（$58.50/月）。",
+        "组合方案反超点：Instantly Growth（$47）加 GlockApps Essential（$59）加 ZeroBounce ONE（$99）合计 $205/月；在 11 个邮箱时低于单买 Mailreach（$214.50），在 14 个邮箱时低于单买 Warmup Inbox Basic（$210）。",
+        "Warmbox 套餐倒挂现象：Solo 单邮箱年付 $15/月（月付 $19），但 Start-up（3 邮箱年付 $69/月、月付 $79/月）折合 $23.00/$26.33 每邮箱，Growth（6 邮箱 $139/月）折合 $23.17 每邮箱，均高于单买 Solo 的每邮箱单价。",
+        "开源自建选项：许可证清晰的开源仓库包括 listmonk（24,838 星，AGPL-3.0）、Postal（17,044 星，MIT）、BillionMail（16,575 星，AGPL-3.0）与 SendPortal（2,197 星，MIT），没有按邮箱收取的 SaaS 订阅费。"
+      ]
+    },
+    {
+      "heading": "9 家已核实冷邮件基础设施 2026 年价目总表",
+      "paragraphs": [
+        "以下数据均取自 2026-12-25 核实的 ReachScoter 公开价目表。不同工具负责发信、发信培育、进收件箱检测或地址清洗等不同环节，替换工具前请确认实际功能范围。"
+      ],
+      "table": {
+        "headers": ["平台（标识）", "主要用途", "计费方式", "入门档位", "年付折算/月", "月付单价", "已核实额度与加购说明"],
+        "rows": [
+          ["Instantly (instantly-ai)", "群发与多账号", "固定套餐", "Growth", "$47 固定", "$47 固定", "5k 封/月且不限账号；Hypergrowth $107（125k 封）；Light Speed $358（500k 封）。"],
+          ["Smartlead (smartlead-ai)", "群发与多账号", "固定套餐", "Base", "$39 固定", "$39 固定", "$39/月起；更高档位增加活跃线索与发信量（$59/月起）。"],
+          ["Warmbox (warmbox)", "邮箱培育", "固定组合包", "Solo", "$15（1 邮箱）", "$19（1 邮箱）", "Start-up $69/$79（3 邮箱）；Growth $139（6 邮箱）。公开上限 6 邮箱。"],
+          ["GlockApps (glockapps)", "进箱位置检测", "固定套餐", "Essential", "$59 固定", "$59 固定", "提供 $0 免费入门档；Essential 年付 $708；Growth $99/月；Enterprise $129/月。"],
+          ["ZeroBounce (zerobounce)", "邮箱有效性校验", "固定/按量", "ZeroBounce ONE", "$99 固定", "$99 固定", "按量校验起价 $39/2,000 点数（折合每千封 $19.50）。"],
+          ["lemlist (lemlist)", "多渠道拓展", "按席位", "Email Pro", "$55/席位", "$69/席位", "Multichannel Expert $87/$109 每人每月；资料补全加购 $16/$20 起。"],
+          ["Mailreach (mailreach)", "邮箱培育", "按邮箱", "Email Warmer", "$19.50/邮箱", "$19.50/邮箱", "邮箱培育按邮箱月付；垃圾邮件检测点数单独计费。"],
+          ["Warmup Inbox (warmupinbox)", "邮箱培育", "按邮箱", "Basic", "$15/邮箱", "$15/邮箱", "单邮箱 $180/年（75 封培育/天）；Pro $49/邮箱/月；Max $79/邮箱/月。"],
+          ["Folderly (folderly)", "培育与进箱检测", "按邮箱", "Warm-up & Placement", "$96/邮箱", "$96/邮箱", "按年计费；单独进箱位置检测起价 $79/月（$799/年）。"]
+        ]
+      }
+    },
+    {
+      "heading": "3、10、20、50、100 个邮箱月费对照表（美元）",
+      "paragraphs": [
+        "下表按常见发信规模对比各工具月费：3 个（创始人试水）、10 个（小型销售小组）、20 个（成长期团队）、50 个（代理商或中型公司）及 100 个（高频发信业务）。",
+        "阅读时请注意两项前提。第一，不限账号的发信平台仍会按月发信量或活跃线索数升级（如 Instantly Growth 上限为 5k 封/月，放量需升至 Hypergrowth $107/月含 125k 封）。第二，lemlist 实际按成员席位计费（年付 $55/席位，月付 $69/席位），并非严格按邮箱计费；表中 lemlist 数据仅展示「1 席位对应 1 邮箱」的对比参考值。若单名成员绑定多个邮箱，则只需付一份席位费。"
+      ],
+      "table": {
+        "headers": ["平台与档位", "计费单位", "3 邮箱", "10 邮箱", "20 邮箱", "50 邮箱", "100 邮箱"],
+        "rows": [
+          ["Smartlead (Base)", "固定（按量分档）", "$39", "$39*", "$39*", "$39*", "$39*"],
+          ["Instantly (Growth)", "固定（5k 封/月）", "$47", "$47*", "$47*", "$47*", "$47*"],
+          ["Instantly (Hypergrowth)", "固定（125k 封/月）", "$107", "$107", "$107", "$107", "$107"],
+          ["GlockApps (免费 / Essential)", "固定套餐", "$0 / $59", "$0 / $59", "$0 / $59", "$0 / $59", "$0 / $59"],
+          ["ZeroBounce (按量 2k / ONE)", "按量 / 固定", "$39 / $99", "$39 / $99", "$39 / $99", "$39 / $99", "$39 / $99"],
+          ["Warmbox (年付组合包)", "组合包（上限 6）", "$69 (Start-up)", "需询价（>6）", "需询价（>6）", "需询价（>6）", "需询价（>6）"],
+          ["Warmup Inbox (Basic)", "按邮箱 ($15)", "$45", "$150", "$300", "$750", "$1,500"],
+          ["Mailreach (Email Warmer)", "按邮箱 ($19.50)", "$58.50", "$195", "$390", "$975", "$1,950"],
+          ["lemlist Email Pro (年付 1:1)", "按席位 ($55)", "$165", "$550", "$1,100", "$2,750", "$5,500"],
+          ["lemlist Email Pro (月付 1:1)", "按席位 ($69)", "$207", "$690", "$1,380", "$3,450", "$6,900"],
+          ["Folderly (Warm-up & Placement)", "按邮箱 ($96)", "$288", "$960", "$1,920", "$4,800", "$9,600"]
+        ]
+      },
+      "bullets": [
+        "带星号（*）说明：20 至 100 个邮箱的月发信量通常会超出 Instantly Growth（5k 封/月）。升级至 Hypergrowth（$107/月，125k 封）或 Light Speed（$358/月，500k 封）后，依然大幅低于同规模下的全部按邮箱培育工具。",
+        "Warmbox Growth（$139/月）包含 6 个邮箱（$23.17/邮箱/月），公开页面未列出 6 个以上的套餐，10 至 100 个邮箱需单独询价。",
+        "Folderly 另有单独的进箱位置检测套餐，起价 $79/月（$799/年）。若仅需检测功能，可避开每邮箱 $96/月的培育费用。"
+      ]
+    },
+    {
+      "heading": "按年折算费用对比：10 到 100 个邮箱的年度账单",
+      "paragraphs": [
+        "按邮箱计费在单月账单上容易被忽略，换算成 12 个月总支出后差距一目了然。"
+      ],
+      "table": {
+        "headers": ["单个工具或固定组合", "10 邮箱 / 年", "20 邮箱 / 年", "50 邮箱 / 年", "100 邮箱 / 年"],
+        "rows": [
+          ["Smartlead Base ($39/月)", "$468/年", "$468/年", "$468/年", "$468/年"],
+          ["Instantly Growth ($47/月)", "$564/年", "$564/年", "$564/年", "$564/年"],
+          ["Instantly Hypergrowth ($107/月)", "$1,284/年", "$1,284/年", "$1,284/年", "$1,284/年"],
+          ["精简固定组合：Smartlead ($39) + GlockApps ($59) + ZB 2k 按量 ($39)", "$1,644/年", "$1,644/年", "$1,644/年", "$1,644/年"],
+          ["标准固定组合：Instantly Growth ($47) + GlockApps ($59) + ZB ONE ($99)", "$2,460/年", "$2,460/年", "$2,460/年", "$2,460/年"],
+          ["高量固定组合：Instantly Hypergrowth ($107) + GlockApps ($59) + ZB ONE ($99)", "$3,180/年", "$3,180/年", "$3,180/年", "$3,180/年"],
+          ["Warmup Inbox Basic ($15/邮箱/月)", "$1,800/年", "$3,600/年", "$9,000/年", "$18,000/年"],
+          ["Mailreach Email Warmer ($19.50/邮箱/月)", "$2,340/年", "$4,680/年", "$11,700/年", "$23,400/年"],
+          ["lemlist Email Pro 年付 (1:1 席位 $55)", "$6,600/年", "$13,200/年", "$33,000/年", "$66,000/年"],
+          ["Folderly Warm-up & Placement ($96/邮箱/月)", "$11,520/年", "$23,040/年", "$57,600/年", "$115,200/年"]
+        ]
+      },
+      "bullets": [
+        "100 个邮箱下，用高量固定组合（$3,180/年）替代 Folderly（$115,200/年）每年可少花 $112,020；用标准固定组合（$2,460/年）替代 Mailreach（$23,400/年）每年可少花 $20,940（每月少花 $1,745）。",
+        "100 个邮箱下，精简固定组合（$137/月，合 $1,644/年）比 Warmup Inbox Basic（$1,500/月，合 $18,000/年）每年少花 $16,356（每月少花 $1,363）。"
+      ]
+    },
+    {
+      "heading": "精确交叉点：固定套餐 vs 按邮箱/按席位",
+      "paragraphs": [
+        "盈亏平衡邮箱数等于固定月费（或组合月费）除以单邮箱（或单席位）月费。因为邮箱培育工具每月收 15 至 96 美元/邮箱，不限账号的固定方案往往在极小规模下就能胜出。"
+      ],
+      "table": {
+        "headers": ["固定套餐或组合", "对比的按邮箱/按席位工具", "精确比值", "固定方案胜出起点", "交叉点月费对比"],
+        "rows": [
+          ["Smartlead Base ($39)", "Folderly 培育 ($96/邮箱)", "0.41 邮箱", "1 邮箱", "$96 vs $39/月"],
+          ["Instantly Growth ($47)", "Folderly 培育 ($96/邮箱)", "0.49 邮箱", "1 邮箱", "$96 vs $47/月"],
+          ["Smartlead Base ($39)", "lemlist Email Pro 年付 ($55/席位)", "0.71 席位", "1 席位", "$55 vs $39/月"],
+          ["Folderly 单独检测 ($79)", "Folderly 培育 ($96/邮箱)", "0.82 邮箱", "1 邮箱", "$96 vs $79/月"],
+          ["Instantly Growth ($47)", "lemlist Email Pro 年付 ($55/席位)", "0.85 席位", "1 席位", "$55 vs $47/月"],
+          ["Smartlead Base ($39)", "Mailreach ($19.50/邮箱)", "2.00 邮箱", "3 邮箱", "$58.50 vs $39/月（2 个持平）"],
+          ["Instantly Growth ($47)", "Mailreach ($19.50/邮箱)", "2.41 邮箱", "3 邮箱", "$58.50 vs $47/月"],
+          ["Smartlead Base ($39)", "Warmup Inbox Basic ($15/邮箱)", "2.60 邮箱", "3 邮箱", "$45 vs $39/月"],
+          ["GlockApps Essential ($59)", "Mailreach ($19.50/邮箱)", "3.03 邮箱", "4 邮箱", "$78 vs $59/月"],
+          ["Instantly Growth ($47)", "Warmup Inbox Basic ($15/邮箱)", "3.13 邮箱", "4 邮箱", "$60 vs $47/月"],
+          ["GlockApps Essential ($59)", "Warmup Inbox Basic ($15/邮箱)", "3.93 邮箱", "4 邮箱", "$60 vs $59/月"],
+          ["ZeroBounce ONE ($99)", "Mailreach ($19.50/邮箱)", "5.08 邮箱", "6 邮箱", "$117 vs $99/月"],
+          ["Instantly Hypergrowth ($107)", "Mailreach ($19.50/邮箱)", "5.49 邮箱", "6 邮箱", "$117 vs $107/月"],
+          ["ZeroBounce ONE ($99)", "Warmup Inbox Basic ($15/邮箱)", "6.60 邮箱", "7 邮箱", "$105 vs $99/月"],
+          ["Instantly Hypergrowth ($107)", "Warmup Inbox Basic ($15/邮箱)", "7.13 邮箱", "8 邮箱", "$120 vs $107/月"],
+          ["精简组合 ($137)", "Mailreach ($19.50/邮箱)", "7.03 邮箱", "8 邮箱", "$156 vs $137/月"],
+          ["精简组合 ($137)", "Warmup Inbox Basic ($15/邮箱)", "9.13 邮箱", "10 邮箱", "$150 vs $137/月"],
+          ["标准组合 ($205)", "Mailreach ($19.50/邮箱)", "10.51 邮箱", "11 邮箱", "$214.50 vs $205/月"],
+          ["标准组合 ($205)", "Warmup Inbox Basic ($15/邮箱)", "13.67 邮箱", "14 邮箱", "$210 vs $205/月"],
+          ["Instantly Light Speed ($358)", "Mailreach ($19.50/邮箱)", "18.36 邮箱", "19 邮箱", "$370.50 vs $358/月"],
+          ["Instantly Light Speed ($358)", "Warmup Inbox Basic ($15/邮箱)", "23.87 邮箱", "24 邮箱", "$360 vs $358/月"]
+        ]
+      }
+    },
+    {
+      "heading": "年付与月付差价、独立点数与常见隐性成本",
+      "paragraphs": [
+        "除了单价乘以邮箱数之外，冷邮件基础设施采购中最容易多花钱的地方有三处：组合包单价倒挂、独立点数计费，以及月付高溢价。"
+      ],
+      "bullets": [
+        "Warmbox 单邮箱折算：Solo 1 个邮箱年付 $15/月（月付 $19）；Start-up 3 个邮箱年付 $69/月（月付 $79），折合 $23.00/$26.33 每邮箱，比 Solo 年付单邮箱贵 53%；Growth 6 个邮箱 $139/月，折合 $23.17 每邮箱。升级前务必核对多出的功能是否值得。",
+        "lemlist 月付溢价：Email Pro 月付 $69 比年付 $55 高 25.5%（年付每席位省 $168/年）；Multichannel Expert 年付 $87、月付 $109（月付高 25.3%，年付每席位省 $264/年）；资料补全加购年付 $16 起、月付 $20 起（月付高 25.0%）。",
+        "另算垃圾邮件测试点数：Mailreach 标价 $19.50/邮箱/月仅含发信培育，垃圾邮件测试点数另行收费。对比 GlockApps 的 $0 免费入门档或 $59/月固定档（$708/年）时应把这笔变量加上。",
+        "ZeroBounce 订阅 vs 按量：按量校验起价 $39 购 2,000 点数（每封 $0.0195，每千封 $19.50）。ZeroBounce ONE 固定 $99/月（$1,188/年）约等于 2.54 份入门按量包（约 5,077 封），每月校验少于约 5,000 封的团队应先算按量账单。",
+        "Warmup Inbox 档位跳升：Basic（$15/邮箱/月，单邮箱 $180/年）支持每天 75 封培育邮件；Pro 跳升 3.3 倍至 $49/邮箱/月，Max 达 $79/邮箱/月。"
+      ]
+    },
+    {
+      "heading": "自建开源替代方案（许可证清晰仓库）",
+      "paragraphs": [
+        "ReachScoter 冷邮件基础设施分类下共有 4 个许可证清晰的开源仓库，可彻底免去按邮箱缴纳 SaaS 软件费。但软件免费不代表运行免费：自建仍需承担服务器、独立 IP、域名解析配置、监控与人工维护成本。"
+      ],
+      "table": {
+        "headers": ["仓库名称", "SPDX 协议", "GitHub 星标", "最近更新（核实）", "说明"],
+        "rows": [
+          ["knadh/listmonk (listmonk)", "AGPL-3.0", "24,838", "2026-12-25", "自建邮件列表与群发工具；注意网络修改时的 AGPL-3.0 协议义务。"],
+          ["postalserver/postal (Postal)", "MIT", "17,044", "2026-12-18", "宽松 MIT 协议的事务性与对外 SMTP 邮件服务器。"],
+          ["aaPanel/BillionMail (BillionMail)", "AGPL-3.0", "16,575", "2026-06-11", "自建邮件服务器与营销套件；商业 SaaS 部署前确认 AGPL-3.0 条款。"],
+          ["mettle/sendportal (SendPortal)", "MIT", "2,197", "2026-10-22", "宽松 MIT 协议的邮件营销与群发管理平台。"]
+        ]
+      },
+      "bullets": [
+        "ReachScoter 共收录 14 个许可证清晰的开源仓库（总计 202,781 星），已剔除许可证标为 NOASSERTION 的项目（如 twentyhq/twenty、mautic/mautic、laudspeaker/laudspeaker）。",
+        "需要按自定义邮箱数量离线对比费用时，可使用 ReachScoter 免费网页计算器，或选购一次性 12 美元的 Pro 五表动态公式 Excel 工作簿。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "到多少个邮箱时，Instantly 或 Smartlead 会比 Warmup Inbox 和 Mailreach 更省钱？",
+      "a": "Smartlead Base（$39/月）从 3 个邮箱起就同时低于 Warmup Inbox Basic（$45/月）和 Mailreach（$58.50/月）。Instantly Growth（$47/月）从 3 个邮箱起低于 Mailreach（$58.50），从 4 个邮箱起低于 Warmup Inbox Basic（$60）。"
+    },
+    {
+      "q": "为什么 Folderly 在 100 个邮箱下要 $9,600/月，而单独进箱检测只要 $79/月？",
+      "a": "Folderly 的 Warm-up & Placement 按每邮箱 $96/月年付计价（单邮箱 $1,152/年），100 个邮箱线性放大到 $9,600/月（$115,200/年）。它的单独进箱位置检测属于独立套餐，起价 $79/月（$799/年）。"
+    },
+    {
+      "q": "100 个邮箱用 lemlist 真的要每月 $5,500 吗？",
+      "a": "只有在「1 个席位对应 1 个邮箱」假设下才是这个数字。lemlist Email Pro 按成员席位计费（年付 $55/席位/月，月付 $69）。如果 1 名成员在厂商限制内绑定多个发信邮箱，只需付一份席位费；只有开出 100 个付费席位时才会达到 $5,500/月（$66,000/年）。"
+    },
+    {
+      "q": "10 个邮箱的团队该选 ZeroBounce ONE（$99/月）还是按量 $39/2,000 点数？",
+      "a": "按量校验起价 $39 买 2,000 点数（每千封 $19.50）。$99/月大约等于 2.54 份入门按量包（约 5,077 封）。每月校验量低于约 5,000 封或需求不固定时，通常选按量付费更划算。"
+    },
+    {
+      "q": "使用固定套餐的邮箱培育或校验工具，就等于满足反垃圾邮件法规了吗？",
+      "a": "不等于。ReachScoter 仅为 B2B 软件公开价格与开源协议的信息参考，不构成反垃圾邮件法律合规认证（CAN-SPAM、GDPR、CASL）、数据隐私审签或监管意见。"
+    }
+  ],
+  "sources": [
+    { "label": "ReachScoter 价格目录与核实说明（2026-12-25）", "url": "https://reachscoter.windseed.app" },
+    { "label": "Instantly 官方定价页", "url": "https://instantly.ai/pricing" },
+    { "label": "Smartlead 官方定价页", "url": "https://www.smartlead.ai/pricing" },
+    { "label": "Warmbox 官方定价页", "url": "https://www.warmbox.ai/pricing" },
+    { "label": "GlockApps 官方定价页", "url": "https://glockapps.com/pricing/" },
+    { "label": "ZeroBounce 邮箱校验官方定价页", "url": "https://www.zerobounce.net/email-validation-pricing/" },
+    { "label": "lemlist 官方定价页", "url": "https://www.lemlist.com/pricing" },
+    { "label": "Mailreach 官方定价页", "url": "https://www.mailreach.co/pricing" },
+    { "label": "Warmup Inbox 官方定价页", "url": "https://www.warmupinbox.com/pricing" },
+    { "label": "Folderly 官方定价页", "url": "https://folderly.com/pricing" },
+    { "label": "listmonk GitHub 仓库（AGPL-3.0）", "url": "https://github.com/knadh/listmonk" },
+    { "label": "Postal GitHub 仓库（MIT）", "url": "https://github.com/postalserver/postal" },
+    { "label": "BillionMail GitHub 仓库（AGPL-3.0）", "url": "https://github.com/aaPanel/BillionMail" },
+    { "label": "SendPortal GitHub 仓库（MIT）", "url": "https://github.com/mettle/sendportal" }
+  ]
+}

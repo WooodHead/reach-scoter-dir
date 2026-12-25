@@ -1,0 +1,406 @@
+{
+  "slug": "enrichment-credits-and-call-intel-pricing-2026",
+  "title": "B2B Lead Enrichment Credits, Call Recording & Buyer Intent Pricing Benchmark (2026)",
+  "subtitle": "Side-by-side 2026 USD rate cards for 4 lead-enrichment platforms, all 10 verified conversation-intelligence recorders across 1 to 50 seats, and 3 buyer-intent platforms versus quote-only enterprise suites.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational B2B software pricing & open-source license reference ONLY. NOT anti-spam legal compliance certification (CAN-SPAM, GDPR, CASL), data-privacy sign-off, or regulatory advice. All figures reflect published vendor USD rate cards verified on 2026-12-25 and may change without notice.",
+  "sections": [
+    {
+      "heading": "Executive Summary and Catalog Scope",
+      "paragraphs": [
+        "Across ReachScoter's 182-platform catalog verified on 2026-12-25, only 52 tools publish USD rate cards or clean-SPDX open-source repositories (22 commercial, 16 freemium, and 14 clean-SPDX OSS). The remaining 130 platforms require custom sales quotes.",
+        "This pricing gap is steepest in enrichment and intent software. Out of 34 lead-enrichment platforms, 4 publish USD rate cards, 1 is clean-SPDX open source, and 29 are quote-only. Out of 38 conversation-intelligence platforms, 10 publish USD rate cards, 5 are clean-SPDX open source, and 23 are quote-only. Out of 37 buyer-intent and forecasting platforms, only 3 publish USD rate cards, 3 are clean-SPDX open source, and 31 are quote-only."
+      ],
+      "bullets": [
+        "Lead enrichment (4 priced cards): Clay, Hunter, and Lusha bill flat workspace tiers at entry level ($34 to $50/mo annual), whereas RocketReach bills per seat ($33/user/mo annual, $399/yr listed for 1 seat).",
+        "Call recorders (10 priced cards): Entry annual per-seat prices span $8/user/mo (Krisp) to $19/user/mo (Avoma and Grain), creating a $400/mo to $950/mo monthly spread at 50 seats before add-ons.",
+        "Buyer intent (3 priced cards): Published flat-tier entry plans range from $49/mo (Snitcher) and $79/mo (RB2B) up to $6,000/yr ($500/mo equivalent on Factors.ai Basic).",
+        "Enterprise contrast: Quote-only platforms including Gong, Chorus, ZoomInfo, Demandbase, and 6sense hide list prices behind custom sales contracts and multi-product bundles.",
+        "ReachScoter companion option: All directory entries, calculators, and guides are free; teams modeling multi-category budgets can optionally purchase the $12 one-time Pro 5-sheet live-formula Excel Workbook."
+      ]
+    },
+    {
+      "heading": "Lead Enrichment Pricing: Flat Tiers vs. Per-Seat Credits (4 Verified Cards)",
+      "paragraphs": [
+        "The single largest budgeting mistake in B2B enrichment is multiplying a flat workspace tier by team headcount or assuming per-seat vendors allow unlimited users. Three of the four verified enrichment platforms use flat entry tiers, while one scales linearly with seats.",
+        "Because Clay and Hunter explicitly include unlimited seats on their entry plans, a 50-person team shares one base subscription price before buying extra credits. RocketReach bills per user, so its base license scales 50x from 1 seat to 50 seats at list rate."
+      ],
+      "table": {
+        "headers": [
+          "Platform (Slug)",
+          "Model & Entry Tier",
+          "Annual / Monthly List",
+          "1 Seat / mo",
+          "5 Seats / mo",
+          "10 Seats / mo",
+          "25 Seats / mo",
+          "50 Seats / mo",
+          "Verified Credit & Tier Notes"
+        ],
+        "rows": [
+          [
+            "Hunter (hunter-io)",
+            "Freemium, flat tier (Starter)",
+            "$34/mo annual / $49/mo monthly",
+            "$34",
+            "$34",
+            "$34",
+            "$34",
+            "$34",
+            "Free tier: 50 credits/mo, unlimited users. Starter: 2k credits. Growth: $104 annual / $149 monthly (10k credits)."
+          ],
+          [
+            "Lusha (lusha)",
+            "Commercial, flat tier (Starter)",
+            "$37.45/mo annual ($449.10/yr) / $49.90/mo monthly",
+            "$37.45",
+            "$37.45",
+            "$37.45",
+            "$37.45",
+            "$37.45",
+            "Pro: $52.45 annual / $69.90 monthly. Premium: $399.90 monthly. Multi-seat teams should confirm credit allocations per workspace."
+          ],
+          [
+            "Clay (clay-com)",
+            "Freemium, flat tier (Flex)",
+            "$50/mo / $50/mo (annual Save 10% noted)",
+            "$50",
+            "$50",
+            "$50",
+            "$50",
+            "$50",
+            "Free tier: 500 actions, 100 data credits/mo, unlimited seats. Launch: $167/mo (vendor notes Save 10% on annual)."
+          ],
+          [
+            "RocketReach (rocketreach)",
+            "Commercial, per seat (Essentials)",
+            "$33/user/mo annual ($399/yr) / $69/user/mo monthly",
+            "$33 ($399/yr list)",
+            "$165",
+            "$330",
+            "$825",
+            "$1,650",
+            "Pro+Phone: $75 annual / $119 monthly. Ultimate+Phone: $142 annual / $209 monthly. Multi-seat table reflects linear list multiplication."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What Credit Math Actually Changes at 10 to 50 Seats",
+      "paragraphs": [
+        "At 1 seat, RocketReach Essentials ($33/mo equivalent on $399/yr billing) is slightly cheaper than Hunter Starter ($34/mo annual), Lusha Starter ($37.45/mo annual), and Clay Flex ($50/mo). That advantage flips immediately once a second seat is added.",
+        "At 50 seats on published entry rates, RocketReach Essentials reaches $1,650/mo on annual list multiplication ($3,450/mo at the $69 monthly list price), while Hunter Starter stays at $34/mo before credit upgrades. Even upgrading Hunter to Growth ($104/mo annual for 10k credits) or Clay to Launch ($167/mo) costs far less than 50 individual Essentials licenses, though teams that require direct-dial phone numbers should compare RocketReach Pro+Phone ($75 annual / $119 monthly) against Lusha higher tiers."
+      ],
+      "bullets": [
+        "Verify seat definitions before comparing invoices: unlimited-seat plans (Hunter, Clay) charge by credits or actions, not logins.",
+        "Watch monthly-versus-annual penalties: RocketReach Essentials jumps from $33/user/mo annual to $69/user/mo monthly (more than double), while Hunter jumps from $34 to $49 and Lusha from $37.45 to $49.90.",
+        "Phone data drives steep tier upgrades: RocketReach Ultimate+Phone ($142 annual / $209 monthly) and Lusha Premium ($399.90 monthly) show how quickly list spend grows once mobile numbers are added."
+      ]
+    },
+    {
+      "heading": "Conversation Intelligence: All 10 Verified Recorders (1 to 50 Seats)",
+      "paragraphs": [
+        "The table below lists all 10 verified commercial and freemium meeting recorders in ReachScoter's conversation-intelligence category, sorted from lowest to highest entry annual rate per seat. Monthly totals multiply the published entry annual per-seat price by seat count.",
+        "Seven of the ten platforms offer a free tier ($0) for light evaluation or solo use. Notice the billing exception on Fathom Team: although its per-user annual rate is $15/mo ($19 monthly), Fathom enforces a 2-user minimum on Team ($30/mo annual minimum), leaving solo buyers on the free forever tier."
+      ],
+      "table": {
+        "headers": [
+          "Platform (Slug)",
+          "Model & Entry Tier",
+          "Annual / Monthly per Seat",
+          "1 Seat / mo",
+          "5 Seats / mo",
+          "10 Seats / mo",
+          "25 Seats / mo",
+          "50 Seats / mo",
+          "50 Seats / yr (Annual)"
+        ],
+        "rows": [
+          [
+            "Krisp (krisp-ai)",
+            "Freemium (Pro)",
+            "$8 / $16",
+            "$8",
+            "$40",
+            "$80",
+            "$200",
+            "$400",
+            "$4,800"
+          ],
+          [
+            "Otter.ai (otter-ai)",
+            "Commercial (Pro)",
+            "$8.33 / $16.99",
+            "$8.33",
+            "$41.65",
+            "$83.30",
+            "$208.25",
+            "$416.50",
+            "$4,998"
+          ],
+          [
+            "MeetGeek (meetgeek)",
+            "Freemium (Pro)",
+            "$9.99 / $15.99",
+            "$9.99",
+            "$49.95",
+            "$99.90",
+            "$249.75",
+            "$499.50",
+            "$5,994"
+          ],
+          [
+            "Fireflies.ai (fireflies-ai)",
+            "Freemium (Pro)",
+            "$10 / $10",
+            "$10",
+            "$50",
+            "$100",
+            "$250",
+            "$500",
+            "$6,000"
+          ],
+          [
+            "Granola (granola-so)",
+            "Freemium (Business)",
+            "$14 / $14",
+            "$14",
+            "$70",
+            "$140",
+            "$350",
+            "$700",
+            "$8,400"
+          ],
+          [
+            "Circleback (circleback)",
+            "Freemium (Pro)",
+            "$15 / $15",
+            "$15",
+            "$75",
+            "$150",
+            "$375",
+            "$750",
+            "$9,000"
+          ],
+          [
+            "Fathom (fathom-video)",
+            "Freemium (Team, 2-user min)",
+            "$15 / $19",
+            "$0 free / $30 (2-min)",
+            "$75",
+            "$150",
+            "$375",
+            "$750",
+            "$9,000"
+          ],
+          [
+            "Read.ai (read-ai)",
+            "Freemium (Pro)",
+            "$15 / $19.75",
+            "$15",
+            "$75",
+            "$150",
+            "$375",
+            "$750",
+            "$9,000"
+          ],
+          [
+            "Avoma (avoma)",
+            "Commercial (Startup)",
+            "$19 / $19",
+            "$19",
+            "$95",
+            "$190",
+            "$475",
+            "$950",
+            "$11,400"
+          ],
+          [
+            "Grain (grain-co)",
+            "Freemium (Starter)",
+            "$19 / $19",
+            "$19",
+            "$95",
+            "$190",
+            "$475",
+            "$950",
+            "$11,400"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Hidden Tier Step-Ups and Coaching Add-Ons",
+      "paragraphs": [
+        "Entry recorder pricing covers transcription and meeting summaries, not full sales coaching or revenue intelligence. Comparing Business, Enterprise, and add-on pricing shows why two teams of 50 reps can spend very different amounts on the same category.",
+        "Monthly-billed rates also widen the gap dramatically on low-headline vendors. At 50 seats on monthly list pricing, Krisp Pro rises from $400/mo to $800/mo, Otter.ai Pro rises from $416.50/mo to $849.50/mo, MeetGeek Pro rises from $499.50/mo to $799.50/mo, Fathom Team rises from $750/mo to $950/mo, and Read.ai Pro rises from $750/mo to $987.50/mo."
+      ],
+      "bullets": [
+        "Avoma Conversation Intelligence add-on (+$29/seat/mo): Pairing Avoma Startup ($19/recorder seat/mo) with the +$29/seat/mo Conversation Intelligence add-on equals $48/seat/mo ($480/mo for 10 seats, $2,400/mo or $28,800/yr for 50 seats). Pairing Enterprise ($39) with the same add-on equals $68/seat/mo ($3,400/mo or $40,800/yr for 50 seats).",
+        "Business and mid-tier upgrades at 50 seats (annual list): Fireflies.ai Business ($19/seat/mo) equals $950/mo ($11,400/yr); Fathom Business ($25/user/mo) and Circleback Business ($25/seat/mo) each equal $1,250/mo ($15,000/yr); Otter.ai Business ($19.99/user/mo annual, $30 list monthly) equals $999.50/mo annual; MeetGeek Business ($19/user/mo annual, $27 monthly) equals $950/mo annual.",
+        "Enterprise tiers at 50 seats (annual list): Read.ai Enterprise ($22.50 annual / $29.75 monthly) equals $1,125/mo and Enterprise+ ($29.75 / $39.75) equals $1,487.50/mo; Granola Enterprise (from $35/user/mo) and Circleback Enterprise ($35/seat/mo) equal $1,750/mo ($21,000/yr); Fireflies.ai Enterprise ($39/seat/mo) equals $1,950/mo ($23,400/yr)."
+      ]
+    },
+    {
+      "heading": "Buyer Intent & Visitor Identification Pricing (3 Verified Cards)",
+      "paragraphs": [
+        "Buyer-intent platforms mostly sell custom enterprise contracts: 31 of 37 platforms in ReachScoter's buyer-intent and forecasting category list no public USD rate card. The three transparent exceptions bill flat tiers tied to identified-company volume or platform depth rather than user seats.",
+        "Because all three entry plans use flat workspace pricing, the monthly base cost remains constant from 1 seat to 50 seats until account volume pushes the team into a higher tier."
+      ],
+      "table": {
+        "headers": [
+          "Platform (Slug)",
+          "Model & Entry Tier",
+          "Entry Rate (Flat, 1 to 50 Seats)",
+          "Annualized Entry Total",
+          "Verified Tier Ladder & Volume Limits"
+        ],
+        "rows": [
+          [
+            "Snitcher (snitcher)",
+            "Commercial, flat tier (Starter)",
+            "$49/mo",
+            "$588/yr",
+            "600 identified companies/yr at $49/mo; scales to $79 (1.2k), $109 (3k), $149 (6k), and $199 (9k)."
+          ],
+          [
+            "RB2B (rb2b)",
+            "Freemium, flat tier (Starter)",
+            "$79/mo",
+            "$948/yr",
+            "Free company-level tier ($0); Starter $79/mo; Pro from $149/mo; Pro+ from $199/mo."
+          ],
+          [
+            "Factors.ai (factors-ai)",
+            "Commercial, flat tier (Basic)",
+            "$500/mo eq.",
+            "$6,000/yr",
+            "Basic $6,000/yr ($500/mo eq.); Growth $20,000/yr; Enterprise from $36,000/yr (vendor also displays a $199/mo intro note)."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Contrasting Quote-Only Enterprise Platforms",
+      "paragraphs": [
+        "High-end enterprise platforms dominate mindshare in all three categories, yet none of them publish transparent self-serve USD rate cards on their public pricing pages. Understanding what stays hidden helps buyers prepare tighter RFPs.",
+        "In ReachScoter's verified catalog, Gong (gong-io), Chorus (chorus-ai), ZoomInfo (zoominfo), and Demandbase (demandbase) are all tagged as custom-quote platforms with no verified public USD rate. Outside the verified catalog rate cards, 6sense likewise operates as a custom-quote enterprise buyer-intent suite without public list pricing."
+      ],
+      "table": {
+        "headers": [
+          "Enterprise Platform",
+          "Category",
+          "ReachScoter Slug",
+          "Pricing Model",
+          "Published USD Rate Card"
+        ],
+        "rows": [
+          [
+            "Gong",
+            "Conversation intelligence",
+            "gong-io",
+            "Custom quote",
+            "Not published (request sales quote)"
+          ],
+          [
+            "Chorus",
+            "Conversation intelligence",
+            "chorus-ai",
+            "Custom quote",
+            "Not published (request sales quote)"
+          ],
+          [
+            "ZoomInfo",
+            "Lead enrichment",
+            "zoominfo",
+            "Custom quote",
+            "Not published (request sales quote)"
+          ],
+          [
+            "Demandbase",
+            "Buyer intent & forecasting",
+            "demandbase",
+            "Custom quote",
+            "Not published (request sales quote)"
+          ],
+          [
+            "6sense",
+            "Buyer intent & forecasting",
+            "External comparison (no catalog rate card)",
+            "Custom quote",
+            "Not published (request sales quote)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Sample Combined Stack Budgets (Published Entry Rates Only)",
+      "paragraphs": [
+        "Rather than guessing opaque enterprise bundles, teams can establish a transparent cost floor by combining one verified enrichment tier, one verified meeting recorder, and one verified buyer-intent tier. The examples below sum only published entry annual list rates before optional add-ons, phone-data upgrades, or overage credits."
+      ],
+      "bullets": [
+        "Lean 1-seat founder stack: Hunter Starter ($34/mo) + Krisp Pro ($8/mo) + Snitcher Starter ($49/mo) = $91/mo ($1,092/yr). Swapping to Fathom requires either staying on Fathom Free ($0) or paying the 2-user minimum ($30/mo).",
+        "Growth 10-seat sales team stack: Clay Flex ($50/mo) + Fireflies.ai Pro ($100/mo for 10 seats) + RB2B Starter ($79/mo) = $229/mo ($2,748/yr).",
+        "50-seat mid-market baseline with coaching add-on: Hunter Starter ($34/mo) + Avoma Startup with Conversation Intelligence add-on ($2,400/mo for 50 seats) + Factors.ai Basic ($500/mo eq.) = $2,934/mo ($35,208/yr) — still before credit upgrades, extra workflows, or CRM licenses.",
+        "Alternative 50-seat baseline without add-on fees: Clay Flex ($50/mo) + Fathom Business ($1,250/mo for 50 seats) + Snitcher Starter ($49/mo) = $1,349/mo ($16,188/yr), though heavy teams typically step up to Clay Launch ($167/mo) and higher Snitcher company tiers ($79 to $199/mo)."
+      ]
+    },
+    {
+      "heading": "Important Legal and Privacy Scope Notes",
+      "paragraphs": [
+        "This guide compares published software pricing only. Recording sales calls, enriching B2B personal contact details, and identifying website visitors all trigger regional privacy, consent, and electronic-communication obligations outside software pricing.",
+        "Readers should have qualified legal and privacy counsel review consent prompts, opt-out handling, data-processing terms, and applicable rules (such as CAN-SPAM, GDPR, CASL, and call-recording consent laws) before deploying any vendor listed here."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which verified lead-enrichment platforms allow unlimited seats on entry pricing?",
+      "a": "Hunter (Free tier with 50 credits/mo; Starter at $34/mo annual or $49 monthly for 2k credits) and Clay (Free tier with 500 actions and 100 data credits/mo; Flex at $50/mo) explicitly include unlimited seats. By contrast, RocketReach Essentials bills per seat at $33/user/mo annual ($399/yr listed) or $69 monthly."
+    },
+    {
+      "q": "What is the cheapest verified meeting recorder for 50 seats?",
+      "a": "On published entry annual rates, Krisp Pro ($8/user/mo) totals $400/mo ($4,800/yr) for 50 seats, followed closely by Otter.ai Pro ($8.33/user/mo, $416.50/mo) and MeetGeek Pro ($9.99/user/mo, $499.50/mo). On monthly billing without annual commitment, Fireflies.ai Pro ($10/seat/mo, $500/mo) is lower than Krisp monthly ($16/user/mo, $800/mo)."
+    },
+    {
+      "q": "Can a solo buyer purchase a single seat on Fathom Team?",
+      "a": "No. Fathom Team is listed at $15/user/mo annual ($19 monthly) with a 2-user minimum ($30/mo annual minimum). Solo users can instead use Fathom's free forever tier."
+    },
+    {
+      "q": "Why does Avoma's total price jump when teams add Conversation Intelligence?",
+      "a": "Avoma's Startup tier ($19/recorder seat/mo annual) covers base meeting recording. Adding Avoma's Conversation Intelligence add-on adds +$29/seat/mo, bringing Startup plus Conv. Intel to $48/seat/mo ($480/mo for 10 seats, $2,400/mo for 50 seats) and Enterprise ($39) plus Conv. Intel to $68/seat/mo."
+    },
+    {
+      "q": "Do Gong, Chorus, ZoomInfo, Demandbase, or 6sense publish USD pricing?",
+      "a": "None of those five enterprise platforms published a self-serve USD rate card when checked on 2026-12-25. Buyers must request a custom quote directly from each vendor and verify renewal caps, seat minimums, and credit overage terms in the order form."
+    },
+    {
+      "q": "Does this pricing benchmark certify GDPR, CAN-SPAM, or CASL compliance?",
+      "a": "No. ReachScoter provides informational B2B software pricing and open-source license references only, not legal compliance certification, data-privacy sign-off, or regulatory advice."
+    }
+  ],
+  "sources": [
+    { "label": "Clay Pricing", "url": "https://www.clay.com/pricing" },
+    { "label": "Lusha Pricing", "url": "https://www.lusha.com/pricing/" },
+    { "label": "Hunter Pricing", "url": "https://hunter.io/pricing" },
+    { "label": "RocketReach Pricing", "url": "https://rocketreach.co/pricing" },
+    { "label": "Fathom Pricing", "url": "https://fathom.video/pricing" },
+    { "label": "Fireflies.ai Pricing", "url": "https://fireflies.ai/pricing" },
+    { "label": "Avoma Pricing", "url": "https://www.avoma.com/pricing" },
+    { "label": "Grain Pricing", "url": "https://grain.com/pricing" },
+    { "label": "Read.ai Pricing", "url": "https://www.read.ai/plans-pricing" },
+    { "label": "Otter.ai Pricing", "url": "https://otter.ai/pricing" },
+    { "label": "Granola Pricing", "url": "https://www.granola.ai/pricing" },
+    { "label": "Circleback Pricing", "url": "https://circleback.ai/pricing" },
+    { "label": "MeetGeek Pricing", "url": "https://meetgeek.ai/pricing" },
+    { "label": "Krisp Pricing", "url": "https://krisp.ai/pricing/" },
+    { "label": "RB2B Pricing", "url": "https://www.rb2b.com/pricing" },
+    { "label": "Snitcher Pricing", "url": "https://www.snitcher.com/pricing" },
+    { "label": "Factors.ai Pricing", "url": "https://www.factors.ai/pricing" },
+    { "label": "Gong", "url": "https://www.gong.io" },
+    { "label": "Chorus", "url": "https://www.chorus.ai" },
+    { "label": "ZoomInfo", "url": "https://www.zoominfo.com" },
+    { "label": "Demandbase", "url": "https://www.demandbase.com" },
+    { "label": "ReachScoter Directory", "url": "https://reachscoter.windseed.app" }
+  ]
+}

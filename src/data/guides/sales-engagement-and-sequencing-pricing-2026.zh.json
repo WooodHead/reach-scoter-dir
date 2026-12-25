@@ -1,0 +1,222 @@
+{
+  "slug": "sales-engagement-and-sequencing-pricing-2026",
+  "title": "2026 销售拓展与邮件序列工具定价指南：12 家核实价目表对比",
+  "subtitle": "按 1、5、10、25 个席位测算按席位与固定套餐的成本交叉点，拆开年付与月付溢价、免费版额度及 LinkedIn 发信账号加购费用。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅为 B2B 软件公开价格与开源协议的信息参考，核实日期为 2026-12-25。本文不构成反垃圾邮件法律合规认证（CAN-SPAM、GDPR、CASL）、数据隐私审签或监管意见。实际账单可能因税费、联系人上限、加购项及大客户议价而有所不同。",
+  "sections": [
+    {
+      "heading": "核心结论：席位规模比起步价更决定总预算",
+      "paragraphs": [
+        "ReachScoter 共收录 182 个平台，其中包括 22 个商业付费产品、16 个免费增值产品与 14 个许可证清晰的开源仓库（合计 52 个有公开价格或开源信息的条目，另有 130 个需询价产品）。在销售拓展分类的 39 个平台中，有 12 家公布了 2026 年美元价目表，可直接横向测算。",
+        "这 12 家工具的入门月费集中在 15 美元到 100 美元之间。一旦团队人数超过 3 人，总支出差距就会迅速拉开。5 个固定套餐基础版主要按潜在客户数量、联系人上限或工作区收费；其余 7 个按席位或发信账号计费的工具会随人数线性上涨，直到触发阶梯价或代理商套餐。",
+        "2026 年制定拓展预算主要看四件事：选按席位还是固定套餐、是否用年付或季付省下 9.7% 至 40.0% 的月付溢价、分清免费额度和升级触发条件，以及把 LinkedIn 发信账号单独列项核算。"
+      ],
+      "bullets": [
+        "按席位最低入门价：Yesware Pro 年付 15 美元/席位/月（月付 19 美元），并提供永久免费版。",
+        "固定套餐最低入门价：SalesBlink Starter 年付 25 美元/月（月付 29 美元），其次是 Saleshandy Starter 年付 34 美元/月（月付 41 美元）。",
+        "月付溢价最高前三名：Reply.io 月付（49 美元/席位）比年付（35 美元/席位）高出 40.0%；Expandi Launch 月付（79 美元/账号）比年付（59 美元/账号）高出 33.9%；Snov.io Starter 月付（49 美元）比年付（36.75 美元）高出 33.3%。",
+        "25 个发信账号最大省钱点：HeyReach Agency（999 美元/月包 25 至 50 个发信账号）相比 Growth 季付线性费用（1,800 美元/月）每月省 801 美元（降幅 44.5%），相比 Growth 月付（1,975 美元/月）每月省 976 美元（降幅 49.4%）。",
+        "开源参考：销售拓展分类下唯一许可证清晰的开源仓库为 Krayin CRM（krayin/laravel-crm，MIT 协议，截至 2026-12-21 有 24,424 颗星），适合愿意自建运维的团队。"
+      ]
+    },
+    {
+      "heading": "12 家已核实销售拓展平台 2026 年价目总表",
+      "paragraphs": [
+        "下表列出 ReachScoter 销售拓展分类中全部 12 家公开美元价目表，核实日期为 2026-12-25。年付折算月费列展示年付方案的平均月单价；其中 HeyReach Growth 为按季付费（72 美元/席位/月）。"
+      ],
+      "table": {
+        "headers": ["平台（标识）", "付费类型", "计费方式", "入门套餐", "年付折算/月", "月付单价", "关键额度与加购说明"],
+        "rows": [
+          ["Apollo.io (apollo-io)", "免费增值", "按席位", "Basic", "$49/席位", "$49/席位", "免费版 900 点数；Basic 年付含 30k 点数；Professional 年付 $79/席位/月（48k 点数）。"],
+          ["Reply.io (reply-io)", "商业付费", "按席位", "Email Volume", "$35/席位", "$49/席位", "官网标示年付省 30%（实算 $35 相对 $49 省 28.6%）；按月活跃联系人扩展。"],
+          ["Klenty (klenty)", "商业付费", "固定套餐", "Startup", "$100 固定", "$100 固定", "年付起价含 8k 潜在客户；拨号与通话分析加购另收 +$100/月。"],
+          ["Mailshake (mailshake)", "商业付费", "按席位", "Starter", "$25/席位", "$29/席位", "Email Outreach 为 $45/$49；Sales Engagement 为 $85/$99 每人每月。"],
+          ["QuickMail (quickmail)", "商业付费", "固定套餐", "Basic", "$49 固定", "$49 固定", "含 1,000 上传联系人；Pro $99/月（25,000 联系人）；Expert $299/月（2 个工作区）。"],
+          ["Snov.io (snov-io)", "免费增值", "固定套餐", "Starter", "$36.75 固定", "$49 固定", "含免费试用/入门版；Pro S 为 $89.25/$119；LinkedIn 槽位 +$69/月。"],
+          ["Mixmax (mixmax)", "免费增值", "按席位", "SMB", "$29/席位", "$29/席位", "免费版每月 50 名收件人；更高档位为 $89–$129/人/月。"],
+          ["Yesware (yesware)", "免费增值", "按席位", "Pro", "$15/席位", "$19/席位", "永久免费版；Premium 月付 $45；Enterprise 月付 $85。"],
+          ["Saleshandy (saleshandy)", "商业付费", "固定套餐", "Starter", "$34 固定", "$41 固定", "年付 $408/年；Pro $76/$99；Scale $149/$189。"],
+          ["Expandi (expandi)", "商业付费", "按账号", "Solo", "$79/账号", "$99/账号", "Studio $69/$89（2–10 账号）；Launch $59/$79（11–24 账号）。"],
+          ["HeyReach (heyreach)", "商业付费", "按发信账号", "Growth", "$72/席位（季付）", "$79/账号", "Agency $999/月固定（25–50 账号）；Unlimited $2,999/月。"],
+          ["SalesBlink (salesblink)", "商业付费", "固定套餐", "Starter", "$25 固定", "$29 固定", "Growth $79/$99；Business $179/$199。"]
+        ]
+      }
+    },
+    {
+      "heading": "1、5、10、25 席位费用对照表（年付/季付基准）",
+      "paragraphs": [
+        "下表展示各平台在优惠周期（年付，HeyReach Growth 为季付）下对应的美元月费，不含额外点数、拨号插件或 LinkedIn 槽位等加购成本。",
+        "固定套餐按公开基础档列示月费，因为其计价重点是潜在客户、联系人或工作区容量而非单一席位数。将基础档用于 10 人或 25 人团队前，务必先向厂商核实成员席位与联系人上限。",
+        "Expandi 公开的阶梯价只覆盖至 24 个账号（Launch 年付 59 美元/账号/月，月付 79 美元）。因此 25 席位栏仅展示按 Launch 单价折算的下限参考；25 个及以上账号需联系厂商确认大客户报价。"
+      ],
+      "table": {
+        "headers": ["平台", "计费方式", "1 席位", "5 席位", "10 席位", "25 席位", "25 席位折合年费"],
+        "rows": [
+          ["Yesware (Pro)", "按席位", "$15", "$75", "$150", "$375", "$4,500/年"],
+          ["Mailshake (Starter)", "按席位", "$25", "$125", "$250", "$625", "$7,500/年"],
+          ["Mixmax (SMB)", "按席位", "$29", "$145", "$290", "$725", "$8,700/年"],
+          ["Reply.io (Email Volume)", "按席位", "$35", "$175", "$350", "$875", "$10,500/年"],
+          ["Apollo.io (Basic)", "按席位", "$49", "$245", "$490", "$1,225", "$14,700/年"],
+          ["Expandi (Solo/Studio/Launch)", "按账号", "$79 (Solo)", "$345 (Studio)", "$690 (Studio)", "$1,475 下限（超 24）", "$17,700/年 下限"],
+          ["HeyReach (Growth/Agency)", "按账号/固定", "$72 (Growth 季付)", "$360 (Growth 季付)", "$720 (Growth 季付)", "$999 (Agency 固定)", "$11,988/年"],
+          ["SalesBlink (Starter)", "固定套餐", "$25", "$25（核实上限）", "$25（核实上限）", "$25（核实上限）", "$300/年 基础"],
+          ["Saleshandy (Starter)", "固定套餐", "$34", "$34（核实上限）", "$34（核实上限）", "$34（核实上限）", "$408/年 基础"],
+          ["Snov.io (Starter)", "固定套餐", "$36.75", "$36.75（核实上限）", "$36.75（核实上限）", "$36.75（核实上限）", "$441/年 基础"],
+          ["QuickMail (Basic)", "固定套餐", "$49", "$49（1k 上限）", "$49（1k 上限）", "$49（1k 上限）", "$588/年 基础"],
+          ["Klenty (Startup)", "固定套餐", "$100", "$100（8k 上限）", "$100（8k 上限）", "$100（8k 上限）", "$1,200/年 基础"]
+        ]
+      },
+      "bullets": [
+        "若按月付计算，25 席位线性费用升至：Yesware $475/月（$5,700/年）、Mailshake $725/月（$8,700/年）、Mixmax $725/月（$8,700/年）、Reply.io $1,225/月（$14,700/年）、Apollo Basic $1,225/月（$14,700/年）、Expandi Launch 下限参考 $1,975/月（$23,700/年）。",
+        "即使 25 人团队因容量限制升级至更高固定档位，软件费用仍低于高单价按席位方案：QuickMail Pro $99/月（25,000 联系人）或 Expert $299/月（2 个工作区）、Saleshandy Scale 年付 $149/月（月付 $189）、SalesBlink Business 年付 $179/月（月付 $199）、Klenty Startup 加拨号插件年付 $200/月。"
+      ]
+    },
+    {
+      "heading": "按席位 vs 固定套餐成本交叉测算",
+      "paragraphs": [
+        "盈亏平衡席位数等于固定套餐月费除以按席位单价。只要实际人数高于该整数，且固定套餐的联系人与工作区额度足以承载业务量，固定套餐就更省钱。",
+        "2026 年价目表最值得注意的一点是交叉点来得很早：哪怕拿价格更高的 Klenty Startup（$100/月）或 QuickMail Pro（$99/月）去对比，只需 3 到 7 名销售就会反超看似便宜的按席位套餐。"
+      ],
+      "table": {
+        "headers": ["按席位方案（年付单价）", "对比的固定套餐", "精确比值", "固定套餐更便宜的起点", "交叉点月费对比"],
+        "rows": [
+          ["Mailshake Starter ($25/席位)", "Saleshandy Starter ($34)", "1.36 席位", "2 席位", "$50 vs $34/月"],
+          ["Yesware Pro ($15/席位)", "SalesBlink Starter ($25)", "1.67 席位", "2 席位", "$30 vs $25/月"],
+          ["Mixmax SMB ($29/席位)", "QuickMail Basic ($49)", "1.69 席位", "2 席位", "$58 vs $49/月"],
+          ["Mailshake Starter ($25/席位)", "QuickMail Basic ($49)", "1.96 席位", "2 席位", "$50 vs $49/月"],
+          ["Apollo.io Basic ($49/席位)", "QuickMail Pro ($99)", "2.02 席位", "3 席位", "$147 vs $99/月"],
+          ["Apollo.io Basic ($49/席位)", "Klenty Startup ($100)", "2.04 席位", "3 席位", "$147 vs $100/月"],
+          ["Yesware Pro ($15/席位)", "Saleshandy Starter ($34)", "2.27 席位", "3 席位", "$45 vs $34/月"],
+          ["Yesware Pro ($15/席位)", "Snov.io Starter ($36.75)", "2.45 席位", "3 席位", "$45 vs $36.75/月"],
+          ["Reply.io ($35/席位)", "QuickMail Pro ($99)", "2.83 席位", "3 席位", "$105 vs $99/月"],
+          ["Reply.io ($35/席位)", "Klenty Startup ($100)", "2.86 席位", "3 席位", "$105 vs $100/月"],
+          ["Yesware Pro ($15/席位)", "QuickMail Basic ($49)", "3.27 席位", "4 席位", "$60 vs $49/月"],
+          ["Mixmax SMB ($29/席位)", "Klenty Startup ($100)", "3.45 席位", "4 席位", "$116 vs $100/月"],
+          ["Mailshake Starter ($25/席位)", "QuickMail Pro ($99)", "3.96 席位", "4 席位", "$100 vs $99/月"],
+          ["Mailshake Starter ($25/席位)", "Klenty Startup ($100)", "4.00 席位", "5 席位", "$125 vs $100/月（4 席持平）"],
+          ["Reply.io ($35/席位)", "Saleshandy Scale ($149)", "4.26 席位", "5 席位", "$175 vs $149/月"],
+          ["Apollo.io Basic ($49/席位)", "QuickMail Expert ($299)", "6.10 席位", "7 席位", "$343 vs $299/月"],
+          ["Yesware Pro ($15/席位)", "Klenty Startup ($100)", "6.67 席位", "7 席位", "$105 vs $100/月"],
+          ["Yesware Pro ($15/席位)", "Klenty + 拨号插件 ($200)", "13.33 席位", "14 席位", "$210 vs $200/月"],
+          ["HeyReach Growth ($72 季付)", "HeyReach Agency ($999)", "13.88 账号", "14 账号", "$1,008 vs $999/月"]
+        ]
+      }
+    },
+    {
+      "heading": "年付 vs 月付溢价明细",
+      "paragraphs": [
+        "12 家核实厂商中，有 4 家入门月费与年付单价完全一致（Apollo.io $49、Klenty $100、Mixmax $29、QuickMail $49）；其余 8 家对短期付费收取明显溢价。长期开展销售拓展的团队应先算清年度差价，避免无意间为灵活性多付高额账单。"
+      ],
+      "table": {
+        "headers": ["平台与套餐", "年付（或季付）/月", "月付单价", "月付溢价率", "相对月付省下", "每单位每年节省"],
+        "rows": [
+          ["Reply.io (Email Volume)", "$35/席位", "$49/席位", "+40.0%", "28.6%", "$168/席位/年"],
+          ["Expandi (Launch, 11–24 账号)", "$59/账号", "$79/账号", "+33.9%", "25.3%", "$240/账号/年"],
+          ["Snov.io (Starter)", "$36.75 固定", "$49 固定", "+33.3%", "25.0%", "$147/年"],
+          ["Expandi (Studio, 2–10 账号)", "$69/账号", "$89/账号", "+29.0%", "22.5%", "$240/账号/年"],
+          ["Yesware (Pro)", "$15/席位", "$19/席位", "+26.7%", "21.1%", "$48/席位/年"],
+          ["Expandi (Solo, 1 账号)", "$79/账号", "$99/账号", "+25.3%", "20.2%", "$240/账号/年"],
+          ["Saleshandy (Starter)", "$34 固定", "$41 固定", "+20.6%", "17.1%", "$84/年"],
+          ["Mailshake (Starter)", "$25/席位", "$29/席位", "+16.0%", "13.8%", "$48/席位/年"],
+          ["SalesBlink (Starter)", "$25 固定", "$29 固定", "+16.0%", "13.8%", "$48/年"],
+          ["HeyReach (Growth)", "$72/席位（季付）", "$79/账号", "+9.7%", "8.9%", "$84/账号/年折算"]
+        ]
+      },
+      "bullets": [
+        "10 席位使用 Reply.io 时，月付（$490/月）比年付（$350/月）每年多花 $1,680；25 席位时差距扩大到每年 $4,200（$14,700 对比 $10,500）。",
+        "Expandi 10 个 Studio 账号改用年付（$690/月）比月付（$890/月）每年可省 $2,400。",
+        "建议仅在 1 至 2 个月试跑阶段采用月付；验证回复率与使用流程后，在 Reply.io、Snov.io 和 Expandi 上切回年付回报最直接。"
+      ]
+    },
+    {
+      "heading": "LinkedIn 发信账号与多渠道加购成本",
+      "paragraphs": [
+        "只要引入 LinkedIn 自动拓展，预算结构就会剧变，因为这类产品按绑定的 LinkedIn 账号收费，而不是共享邮件席位。哪怕只加购 1 个 LinkedIn 槽位，入门邮件工具的月费往往也会翻两到三倍。",
+        "12 家核实价目表中，直接标出 LinkedIn 发信账号单价的三家是 Expandi、HeyReach，以及提供 +$69/月槽位加购的 Snov.io。"
+      ],
+      "table": {
+        "headers": ["LinkedIn 配置方案", "1 账号", "5 账号", "10 账号", "25 账号", "25 账号单均成本"],
+        "rows": [
+          ["Snov.io Starter ($36.75 年付) + LinkedIn ($69/槽)", "$105.75/月", "$381.75/月", "$726.75/月", "$1,761.75/月*", "$70.47/账号"],
+          ["Expandi 年付 (Solo / Studio / Launch)", "$79/月", "$345/月", "$690/月", "$1,475/月 下限*", "$59.00/账号 下限"],
+          ["Expandi 月付 (Solo / Studio / Launch)", "$99/月", "$445/月", "$890/月", "$1,975/月 下限*", "$79.00/账号 下限"],
+          ["HeyReach Growth 季付 / Agency 固定", "$72/月", "$360/月", "$720/月", "$999/月 (Agency)", "$39.96/账号"],
+          ["HeyReach Growth 月付 / Agency 固定", "$79/月", "$395/月", "$790/月", "$999/月 (Agency)", "$39.96/账号"]
+        ]
+      },
+      "bullets": [
+        "25 账号说明：Snov.io 数字仅按 1 份 Starter（$36.75）叠加 25 个 $69 槽位测算，未计入可能触发的更高基础套餐；Expandi 数字按 11–24 账号 Launch 单价作为参考下限，24 账号以上未公开定价。",
+        "代理商拐点：HeyReach Agency 固定 $999/月可管理 25–50 个发信账号。25 个账号时折合 $39.96/账号，50 个账号时折合 $19.98/账号；只要活跃发信账号超过 13–14 个，就比按单账号叠加划算得多。",
+        "HeyReach 另设 Unlimited 套餐（$2,999/月），仅当管理远超 50 个活跃 LinkedIn 账号时才值得对比评估。"
+      ]
+    },
+    {
+      "heading": "免费版本、点数额度与常见升级触发点",
+      "paragraphs": [
+        "12 家中有 4 家提供免费入门或永久免费档，团队可在签订年付合同前低成本试用。但免费额度普遍偏紧，后续加上电话拨号、扩大联系人上限或升级权限后，费用跳升幅度很大。"
+      ],
+      "bullets": [
+        "Apollo.io 免费版含 900 点数；Basic 年付（$49/席位/月）提至 30,000 点数，Professional 年付（$79/席位/月）提至 48,000 点数。",
+        "Mixmax 免费版限制每月 50 名收件人；SMB 为 $29/人/月，更高档跳至 $89–$129/人/月（是入门付费档的 3.1 至 4.4 倍）。",
+        "Yesware 提供永久免费版；Pro 年付 $15/席位/月（月付 $19），Premium 月付 $45，Enterprise 月付 $85。",
+        "Snov.io 含免费试用/入门版；Pro S 跳至年付 $89.25/月（月付 $119），再叠加 1 个 LinkedIn 槽位（+$69/月）后年付月均达 $158.25。",
+        "Klenty Startup 年付 $100/月覆盖 8k 潜在客户；加上拨号与通话分析插件（+$100/月）后账单直接翻倍至 $200/月。",
+        "QuickMail Basic（$49/月）仅限上传 1,000 个联系人；升至 25,000 个联系人需换 Pro（$99/月），需 2 个工作区则需 Expert（$299/月）。",
+        "Mailshake 从 Starter（$25/$29）升至 Email Outreach（$45/$49）和 Sales Engagement（$85/$99），年付入门到高配相差 3.4 倍。",
+        "Saleshandy 固定档从 Starter（$34/$41）升至 Pro（$76/$99）和 Scale（$149/$189）；SalesBlink 从 Starter（$25/$29）升至 Growth（$79/$99）和 Business（$179/$199）。"
+      ]
+    },
+    {
+      "heading": "签约前采购核对清单",
+      "paragraphs": [
+        "可使用 ReachScoter 免费目录与预算计算器，将席位预算和陌生邮件发送基础设施费用放在同一张表里比较。若需离线自定义公式测算，也可选购一次性 12 美元的 Pro 五表动态公式 Excel 工作簿。"
+      ],
+      "bullets": [
+        "先确认真正限制账单的计费单位：是成员席位、邮箱数量、LinkedIn 发信账号、月活跃联系人，还是上传的潜在客户条数。",
+        "在 5 人以上团队采购 SalesBlink、Saleshandy、Snov.io、QuickMail 或 Klenty 前，务必向厂商书面确认各档位席位上限。",
+        "签约前就把必选加购算进总价，尤其是 Klenty 拨号插件（+$100/月）和 Snov.io LinkedIn 槽位（+$69/月/个）。",
+        "除入门月付与年付同价的四家（Apollo.io、Klenty、Mixmax、QuickMail）外，建议先用 1 至 2 个月月付试用，确认效果后再切年付。",
+        "LinkedIn 账号数接近 14 个时重新对比 HeyReach Agency（$999/月固定）；超过 24 个账号时提前向 Expandi 询价。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "10 个席位下，哪家销售拓展工具核实的年付费用最低？",
+      "a": "若只看固定套餐入门价，SalesBlink Starter 年付 $25/月（$300/年）、Saleshandy Starter 年付 $34/月（$408/年）、Snov.io Starter 年付 $36.75/月（$441/年）、QuickMail Basic $49/月（$588/年），但需核实各自联系人与席位上限。若严格按席位计费，Yesware Pro 最低，为 $150/月（$15 x 10），其次是 Mailshake Starter 的 $250/月（$25 x 10）。"
+    },
+    {
+      "q": "团队到多少人时，固定套餐会比 Apollo.io Basic 或 Reply.io 更省钱？",
+      "a": "到了 3 个席位时，Klenty Startup（$100/月）和 QuickMail Pro（$99/月）就都低于 Apollo.io Basic（年付 $147/月）与 Reply.io Email Volume（年付 $105/月）。到了 5 个席位时，Saleshandy Scale（年付 $149/月）也低于 Reply.io（年付 $175/月）。"
+    },
+    {
+      "q": "什么时候选 HeyReach Agency 比 Expandi 或 HeyReach Growth 更划算？",
+      "a": "HeyReach Agency 固定 $999/月包含 25 至 50 个 LinkedIn 发信账号。对比 HeyReach Growth 季付（$72/席位/月），从第 14 个账号起就更便宜（$999 对比 $1,008）。到 25 个账号时，相比 Expandi Launch 11–24 账号年付下限参考（$1,475/月）每月至少少花 $476。"
+    },
+    {
+      "q": "所有销售拓展工具的月付都比年付更贵吗？",
+      "a": "不是。Apollo.io（$49）、Klenty（$100）、Mixmax（$29）和 QuickMail（$49）入门月付价与年付折算价相同。其余 8 家月付溢价介于 +9.7%（HeyReach Growth 月付对比季付）与 +40.0%（Reply.io 月付对比年付）之间。"
+    },
+    {
+      "q": "这些价格整理能作为 CAN-SPAM、GDPR 或 CASL 合规证明吗？",
+      "a": "不能。ReachScoter 仅为 B2B 软件公开定价与开源协议的信息参考，不构成反垃圾邮件法律合规认证（CAN-SPAM、GDPR、CASL）、数据隐私审签或监管意见。"
+    }
+  ],
+  "sources": [
+    { "label": "ReachScoter 价格目录与核实说明（2026-12-25）", "url": "https://reachscoter.windseed.app" },
+    { "label": "Apollo.io 官方定价页", "url": "https://www.apollo.io/pricing" },
+    { "label": "Reply.io 官方定价页", "url": "https://reply.io/pricing/" },
+    { "label": "Klenty 官方定价页", "url": "https://www.klenty.com/pricing" },
+    { "label": "Mailshake 官方定价页", "url": "https://mailshake.com/pricing/" },
+    { "label": "QuickMail 官方定价页", "url": "https://quickmail.com/pricing" },
+    { "label": "Snov.io 官方定价页", "url": "https://snov.io/pricing" },
+    { "label": "Mixmax 官方定价页", "url": "https://www.mixmax.com/pricing" },
+    { "label": "Yesware 官方定价页", "url": "https://www.yesware.com/pricing/" },
+    { "label": "Saleshandy 官方定价页", "url": "https://www.saleshandy.com/pricing/" },
+    { "label": "Expandi 官方定价页", "url": "https://expandi.io/pricing/" },
+    { "label": "HeyReach 官方定价页", "url": "https://www.heyreach.io/pricing" },
+    { "label": "SalesBlink 官方定价页", "url": "https://salesblink.io/pricing" },
+    { "label": "Krayin CRM GitHub 仓库（MIT）", "url": "https://github.com/krayin/laravel-crm" }
+  ]
+}

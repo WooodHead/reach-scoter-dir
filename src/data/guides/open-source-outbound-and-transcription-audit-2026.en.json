@@ -1,0 +1,367 @@
+{
+  "slug": "open-source-outbound-and-transcription-audit-2026",
+  "title": "Open-Source Outbound, CRM & Transcription Audit: 14 Clean-SPDX Repos (202,781 Stars, 2026)",
+  "subtitle": "Complete GitHub repository audit of all 14 clean-SPDX open-source alternatives across call transcription, email delivery, CRM, and automation — plus the 3 excluded NOASSERTION repositories.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational B2B software pricing & open-source license reference ONLY. NOT anti-spam legal compliance certification (CAN-SPAM, GDPR, CASL), data-privacy sign-off, or regulatory advice. SPDX license summaries below are factual metadata extracted from GitHub on 2026-12-25 and do NOT constitute legal counsel on license obligations.",
+  "sections": [
+    {
+      "heading": "Audit Summary and Totals",
+      "paragraphs": [
+        "ReachScoter's 182-platform catalog includes 14 open-source repositories that passed a strict clean-SPDX license check on 2026-12-25. Combined across all 14 repositories, the verified star total is exactly 202,781 stars.",
+        "Three well-known repositories — twentyhq/twenty, mautic/mautic, and laudspeaker/laudspeaker — were explicitly excluded from the clean-SPDX directory because their automated GitHub license classification returned NOASSERTION rather than a single unambiguous SPDX identifier."
+      ],
+      "bullets": [
+        "Clean-SPDX repository count: 14 repositories totaling 202,781 GitHub stars as of 2026-12-25.",
+        "Permissive licenses dominate: MIT (7 repos, 119,220 stars, 58.8%), BSD-2-Clause (1 repo, 27,141 stars, 13.4%), and Apache-2.0 (2 repos, 5,322 stars, 2.6%) account for 10 of 14 repos and 151,683 stars (74.8%).",
+        "Network copyleft share: AGPL-3.0 covers 4 repos totaling 51,098 stars (25.2%) across email delivery and CRM categories.",
+        "Category concentration: Conversation intelligence leads with 5 repos (102,686 stars), followed by cold email infrastructure with 4 repos (60,654 stars), sales engagement with 1 repo (24,424 stars), buyer intent & forecasting CRMs with 3 repos (11,892 stars), and lead enrichment/messaging automation with 1 repo (3,125 stars).",
+        "Excluded NOASSERTION repos: twentyhq/twenty, mautic/mautic, and laudspeaker/laudspeaker are documented separately below rather than folded into the 202,781-star total."
+      ]
+    },
+    {
+      "heading": "Complete Table: All 14 Clean-SPDX Open-Source Repositories",
+      "paragraphs": [
+        "Every row below lists verbatim metadata verified on 2026-12-25, ordered from highest to lowest GitHub star count. Summing the stars column across all 14 rows equals exactly 202,781."
+      ],
+      "table": {
+        "headers": [
+          "Repo",
+          "Display Name (Slug)",
+          "Category",
+          "SPDX License",
+          "Stars",
+          "pushedAt",
+          "GitHub URL"
+        ],
+        "rows": [
+          [
+            "Zackriya-Solutions/meetily",
+            "Meetily (meetily-oss)",
+            "conversation-intel",
+            "MIT",
+            "33,711",
+            "2026-12-17",
+            "https://github.com/Zackriya-Solutions/meetily"
+          ],
+          [
+            "SYSTRAN/faster-whisper",
+            "faster-whisper (faster-whisper-oss)",
+            "conversation-intel",
+            "MIT",
+            "27,787",
+            "2026-12-21",
+            "https://github.com/SYSTRAN/faster-whisper"
+          ],
+          [
+            "m-bain/whisperX",
+            "WhisperX (whisperx-oss)",
+            "conversation-intel",
+            "BSD-2-Clause",
+            "27,141",
+            "2026-12-24",
+            "https://github.com/m-bain/whisperX"
+          ],
+          [
+            "knadh/listmonk",
+            "listmonk (listmonk-oss)",
+            "cold-email-infra",
+            "AGPL-3.0",
+            "24,838",
+            "2026-12-25",
+            "https://github.com/knadh/listmonk"
+          ],
+          [
+            "krayin/laravel-crm",
+            "Krayin CRM (krayin-oss)",
+            "sales-engagement",
+            "MIT",
+            "24,424",
+            "2026-12-21",
+            "https://github.com/krayin/laravel-crm"
+          ],
+          [
+            "postalserver/postal",
+            "Postal (postal-oss)",
+            "cold-email-infra",
+            "MIT",
+            "17,044",
+            "2026-12-18",
+            "https://github.com/postalserver/postal"
+          ],
+          [
+            "aaPanel/BillionMail",
+            "BillionMail (billionmail-oss)",
+            "cold-email-infra",
+            "AGPL-3.0",
+            "16,575",
+            "2026-06-11",
+            "https://github.com/aaPanel/BillionMail"
+          ],
+          [
+            "pyannote/pyannote-audio",
+            "pyannote.audio (pyannote-oss)",
+            "conversation-intel",
+            "MIT",
+            "10,932",
+            "2026-12-03",
+            "https://github.com/pyannote/pyannote-audio"
+          ],
+          [
+            "salesagility/SuiteCRM",
+            "SuiteCRM (suitecrm-oss)",
+            "buyer-intent-forecasting",
+            "AGPL-3.0",
+            "5,933",
+            "2026-12-15",
+            "https://github.com/salesagility/SuiteCRM"
+          ],
+          [
+            "espocrm/espocrm",
+            "EspoCRM (espocrm-oss)",
+            "buyer-intent-forecasting",
+            "AGPL-3.0",
+            "3,752",
+            "2026-12-25",
+            "https://github.com/espocrm/espocrm"
+          ],
+          [
+            "dittofeed/dittofeed",
+            "Dittofeed (dittofeed-oss)",
+            "lead-enrichment",
+            "MIT",
+            "3,125",
+            "2026-10-12",
+            "https://github.com/dittofeed/dittofeed"
+          ],
+          [
+            "Vexa-ai/vexa",
+            "Vexa (vexa-oss)",
+            "conversation-intel",
+            "Apache-2.0",
+            "3,115",
+            "2026-12-25",
+            "https://github.com/Vexa-ai/vexa"
+          ],
+          [
+            "cortezaproject/corteza",
+            "Corteza (corteza-oss)",
+            "buyer-intent-forecasting",
+            "Apache-2.0",
+            "2,207",
+            "2026-12-15",
+            "https://github.com/cortezaproject/corteza"
+          ],
+          [
+            "mettle/sendportal",
+            "SendPortal (sendportal-oss)",
+            "cold-email-infra",
+            "MIT",
+            "2,197",
+            "2026-10-22",
+            "https://github.com/mettle/sendportal"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX License Distribution (Objective Metadata Summary)",
+      "paragraphs": [
+        "The table below groups all 14 clean-SPDX repositories by exact SPDX license identifier. This summary records published license tags only and does not offer legal interpretation for any specific commercial product or modification scenario."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "Repo Count",
+          "Combined Stars",
+          "Share of 202,781 Stars",
+          "Included Repositories"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "7",
+            "119,220",
+            "58.8%",
+            "Zackriya-Solutions/meetily, SYSTRAN/faster-whisper, krayin/laravel-crm, postalserver/postal, pyannote/pyannote-audio, dittofeed/dittofeed, mettle/sendportal"
+          ],
+          [
+            "AGPL-3.0",
+            "4",
+            "51,098",
+            "25.2%",
+            "knadh/listmonk, aaPanel/BillionMail, salesagility/SuiteCRM, espocrm/espocrm"
+          ],
+          [
+            "BSD-2-Clause",
+            "1",
+            "27,141",
+            "13.4%",
+            "m-bain/whisperX"
+          ],
+          [
+            "Apache-2.0",
+            "2",
+            "5,322",
+            "2.6%",
+            "Vexa-ai/vexa, cortezaproject/corteza"
+          ]
+        ]
+      },
+      "bullets": [
+        "MIT (7 repos, 119,220 stars): Broadest representation across meeting transcription, mail transport, CRM, and messaging automation.",
+        "AGPL-3.0 (4 repos, 51,098 stars): Concentrated in campaign mailers and CRMs (listmonk, BillionMail, SuiteCRM, EspoCRM); organizations modifying and hosting AGPL-3.0 software over a network generally review its source-availability obligations with legal counsel.",
+        "BSD-2-Clause (1 repo, 27,141 stars): Covers m-bain/whisperX in speech-to-text alignment and transcription.",
+        "Apache-2.0 (2 repos, 5,322 stars): Covers Vexa-ai/vexa (conversation intelligence) and cortezaproject/corteza (CRM and forecasting)."
+      ]
+    },
+    {
+      "heading": "Category Breakdown and Maintenance Recency",
+      "paragraphs": [
+        "Checking pushedAt timestamps alongside star counts separates actively maintained projects from slower-moving repositories. Thirteen of the 14 clean-SPDX repositories recorded commits between October 2026 and December 25, 2026, while only aaPanel/BillionMail showed an older push date (2026-06-11)."
+      ],
+      "table": {
+        "headers": [
+          "ReachScoter Category",
+          "OSS Repo Count",
+          "Combined Stars",
+          "Most Recent Push Date",
+          "Included Repositories"
+        ],
+        "rows": [
+          [
+            "conversation-intel",
+            "5",
+            "102,686",
+            "2026-12-25",
+            "Zackriya-Solutions/meetily, SYSTRAN/faster-whisper, m-bain/whisperX, pyannote/pyannote-audio, Vexa-ai/vexa"
+          ],
+          [
+            "cold-email-infra",
+            "4",
+            "60,654",
+            "2026-12-25",
+            "knadh/listmonk, postalserver/postal, aaPanel/BillionMail, mettle/sendportal"
+          ],
+          [
+            "sales-engagement",
+            "1",
+            "24,424",
+            "2026-12-21",
+            "krayin/laravel-crm"
+          ],
+          [
+            "buyer-intent-forecasting",
+            "3",
+            "11,892",
+            "2026-12-25",
+            "salesagility/SuiteCRM, espocrm/espocrm, cortezaproject/corteza"
+          ],
+          [
+            "lead-enrichment",
+            "1",
+            "3,125",
+            "2026-10-12",
+            "dittofeed/dittofeed"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Excluded NOASSERTION Repositories (3 Projects)",
+      "paragraphs": [
+        "To keep ReachScoter's open-source license filter strict and auditable, any repository whose GitHub license metadata returned NOASSERTION was excluded from the 14-repo list and omitted from the 202,781-star sum.",
+        "Exclusion does NOT mean these projects are unsafe, abandoned, or unusable. It means automated SPDX checks detected custom, mixed, or multi-part license files that require manual legal review before classifying them under a single clean SPDX identifier."
+      ],
+      "table": {
+        "headers": [
+          "Excluded Repository",
+          "Audit Status",
+          "Reason Excluded from Clean-SPDX Total"
+        ],
+        "rows": [
+          [
+            "twentyhq/twenty",
+            "Excluded (NOASSERTION)",
+            "GitHub SPDX check returned NOASSERTION; omitted from the 14-repo, 202,781-star total pending manual license review."
+          ],
+          [
+            "mautic/mautic",
+            "Excluded (NOASSERTION)",
+            "GitHub SPDX check returned NOASSERTION; omitted from the 14-repo, 202,781-star total pending manual license review."
+          ],
+          [
+            "laudspeaker/laudspeaker",
+            "Excluded (NOASSERTION)",
+            "GitHub SPDX check returned NOASSERTION; omitted from the 14-repo, 202,781-star total pending manual license review."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Open-Source vs. Commercial SaaS: Cost Factors to Check",
+      "paragraphs": [
+        "A $0 software license does not equal $0 total cost of ownership. Self-hosting replaces per-seat subscription invoices with infrastructure, engineering time, uptime maintenance, and model or IP-reputation administration that vary widely by team.",
+        "For comparison against verified commercial entry rates in ReachScoter's catalog: paid meeting recorders start at $8 to $19/user/mo annual ($400 to $950/mo for 50 seats on Krisp Pro through Avoma Startup or Grain Starter), while cold-email infrastructure platforms list flat entry tiers such as Smartlead ($39/mo) and Instantly ($47/mo) or per-mailbox tools such as Warmup Inbox ($15/inbox/mo)."
+      ],
+      "bullets": [
+        "Transcription stack pairing: Zackriya-Solutions/meetily (MIT), SYSTRAN/faster-whisper (MIT), m-bain/whisperX (BSD-2-Clause), pyannote/pyannote-audio (MIT), and Vexa-ai/vexa (Apache-2.0) supply self-hosted alternatives to commercial recorders, though GPU or server compute, model updates, and storage are separate operational expenses.",
+        "Email delivery stack pairing: knadh/listmonk (AGPL-3.0), postalserver/postal (MIT), aaPanel/BillionMail (AGPL-3.0), and mettle/sendportal (MIT) handle campaign sending or mail transfer, yet teams must still manage DNS authentication, bounce handling, IP reputation, and applicable sender-compliance rules separately.",
+        "CRM and workflow pairing: krayin/laravel-crm (MIT), salesagility/SuiteCRM (AGPL-3.0), espocrm/espocrm (AGPL-3.0), cortezaproject/corteza (Apache-2.0), and dittofeed/dittofeed (MIT) provide customizable record systems without per-seat SaaS renewals."
+      ]
+    },
+    {
+      "heading": "Legal and Non-Advice Disclaimer",
+      "paragraphs": [
+        "All SPDX tags above mirror GitHub's repository-level license metadata as observed on 2026-12-25. Sub-directories, third-party dependencies, pre-trained speech models (such as gated weights or external model terms), and optional plugins may carry separate licenses.",
+        "Consult qualified legal counsel before redistributing, embedding, commercially hosting, or offering a modified derivative of any repository listed in this audit, and before sending commercial email or recording meetings under CAN-SPAM, GDPR, CASL, or local consent statutes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many clean-SPDX open-source repositories are audited, and what is the exact star sum?",
+      "a": "This audit covers exactly 14 clean-SPDX repositories totaling exactly 202,781 GitHub stars as verified on 2026-12-25."
+    },
+    {
+      "q": "Why were twentyhq/twenty, mautic/mautic, and laudspeaker/laudspeaker excluded?",
+      "a": "All three returned NOASSERTION instead of a single clean SPDX identifier during GitHub license verification. They are transparently documented as excluded and are not counted in the 14-repo or 202,781-star totals."
+    },
+    {
+      "q": "Which SPDX license accounts for the most repositories and stars?",
+      "a": "MIT leads with 7 repositories and 119,220 stars (58.8% of the 202,781 total), followed by AGPL-3.0 with 4 repositories and 51,098 stars (25.2%), BSD-2-Clause with 1 repository and 27,141 stars (13.4%), and Apache-2.0 with 2 repositories and 5,322 stars (2.6%)."
+    },
+    {
+      "q": "Which repositories had the most recent code pushes on 2026-12-25?",
+      "a": "Three repositories recorded pushedAt dates of 2026-12-25: knadh/listmonk, espocrm/espocrm, and Vexa-ai/vexa. Thirteen of the 14 repositories pushed updates between October and December 2026; aaPanel/BillionMail was the oldest at 2026-06-11."
+    },
+    {
+      "q": "Does a clean SPDX tag guarantee every dependency and model weight uses the same license?",
+      "a": "No. Repository-level SPDX metadata reflects only the primary license detected by GitHub. Bundled libraries, container images, plugins, and external speech models may carry separate licensing terms that teams should inspect directly."
+    },
+    {
+      "q": "Does this audit provide legal advice on AGPL-3.0 or CAN-SPAM/GDPR/CASL compliance?",
+      "a": "No. This guide is an informational B2B software pricing and open-source metadata reference only, not legal advice, license clearance, or anti-spam regulatory certification."
+    }
+  ],
+  "sources": [
+    { "label": "Zackriya-Solutions/meetily", "url": "https://github.com/Zackriya-Solutions/meetily" },
+    { "label": "SYSTRAN/faster-whisper", "url": "https://github.com/SYSTRAN/faster-whisper" },
+    { "label": "m-bain/whisperX", "url": "https://github.com/m-bain/whisperX" },
+    { "label": "knadh/listmonk", "url": "https://github.com/knadh/listmonk" },
+    { "label": "krayin/laravel-crm", "url": "https://github.com/krayin/laravel-crm" },
+    { "label": "postalserver/postal", "url": "https://github.com/postalserver/postal" },
+    { "label": "aaPanel/BillionMail", "url": "https://github.com/aaPanel/BillionMail" },
+    { "label": "pyannote/pyannote-audio", "url": "https://github.com/pyannote/pyannote-audio" },
+    { "label": "salesagility/SuiteCRM", "url": "https://github.com/salesagility/SuiteCRM" },
+    { "label": "espocrm/espocrm", "url": "https://github.com/espocrm/espocrm" },
+    { "label": "dittofeed/dittofeed", "url": "https://github.com/dittofeed/dittofeed" },
+    { "label": "Vexa-ai/vexa", "url": "https://github.com/Vexa-ai/vexa" },
+    { "label": "cortezaproject/corteza", "url": "https://github.com/cortezaproject/corteza" },
+    { "label": "mettle/sendportal", "url": "https://github.com/mettle/sendportal" },
+    { "label": "Smartlead Pricing", "url": "https://www.smartlead.ai/pricing" },
+    { "label": "Instantly Pricing", "url": "https://instantly.ai/pricing" },
+    { "label": "Warmup Inbox Pricing", "url": "https://www.warmupinbox.com/pricing" },
+    { "label": "ReachScoter Directory", "url": "https://reachscoter.windseed.app" }
+  ]
+}
