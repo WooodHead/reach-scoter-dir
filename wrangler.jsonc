@@ -47,6 +47,10 @@
         {
           "pattern": "reachscoter.windseed.app/*",
           "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "reachscoter-dev.windseed.app/*",
+          "zone_name": "windseed.app"
         }
       ],
       "triggers": {
